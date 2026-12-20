@@ -48,6 +48,19 @@
 .bhajan-legal{max-width:940px;margin:24px auto 0;padding:15px 17px;border:1px solid #ddc79e;background:#f8efdf;color:#735b4c;font-size:12px;line-height:1.7;text-align:left}
 @media(max-width:760px){.bhajan-grid{grid-template-columns:1fr}.bhajan-cover{height:230px}.bhajan-hero{padding:66px 18px}.bhajan-hero:before,.bhajan-hero:after{font-size:90px}}
 @media(prefers-reduced-motion:reduce){.bhajan-card,.bhajan-hero-inner{animation:none}.bhajan-cover img{transition:none}}
+
+.bhajan-lyrics{margin-top:19px;border-top:1px solid #eadcc4;padding-top:13px}
+.bhajan-lyrics details{border:1px solid #e5d4b7;background:#fffaf1}
+.bhajan-lyrics summary{cursor:pointer;list-style:none;padding:13px 15px;color:#642b2b;font-weight:700;font-size:14px}
+.bhajan-lyrics summary::-webkit-details-marker{display:none}
+.bhajan-lyrics summary:after{content:"＋";float:right;color:#a16a36;font-size:18px}
+.bhajan-lyrics details[open] summary:after{content:"−"}
+.lyric-body{padding:2px 16px 18px;border-top:1px solid #eadcc4}
+.lyric-body h4{margin:17px 0 7px;color:#7d442e;font-size:14px}
+.lyric-body p{margin:0 0 13px;color:#49352d;font-size:15px;line-height:2;white-space:pre-line}
+.lyric-body .refrain{color:#9a6233;font-weight:700}
+.lyric-intro{font-size:12px!important;color:#806b5a!important;line-height:1.7!important}
+
 </style>
 </head>
 <body>
@@ -57,14 +70,365 @@
 <section class="bhajan-library"><div class="wrap"><div class="bhajan-intro"><span class="eyebrow dark">THE DEVOTIONAL MUSIC LIBRARY</span><h2>Listen with devotion</h2><p>Choose a prayer below and play the recording. Each selection includes its language, devotional tradition and a short introduction to its spiritual theme.</p></div>
 <div class="bhajan-filter" role="group" aria-label="Filter devotional songs"><button class="active" type="button" data-filter="all" aria-pressed="true">All recordings</button><button type="button" data-filter="Telugu" aria-pressed="false">Telugu</button><button type="button" data-filter="Hindi" aria-pressed="false">Hindi</button></div>
 <div class="bhajan-grid">
-<article class="bhajan-card" data-language="Telugu"><div class="bhajan-cover"><img src="assets/bhajans/images/bhaja-govindam.webp" alt="Devotional artwork for Bhaja Govindam" loading="lazy"><span class="bhajan-type">Wisdom hymn</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Telugu</span><span>Lord Krishna</span><span>Vedanta</span></div><h3>Bhaja Govindam</h3><p class="bhajan-native" lang="te">భజ గోవిందం (మోహ ముద్గరం)</p><p>A timeless teaching traditionally associated with Adi Shankaracharya. It calls the listener to seek Govinda, cultivate discernment and remember what truly matters beyond fleeting worldly attachments.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/bhaja-govindam.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: devotion, wisdom, impermanence and the pursuit of spiritual knowledge.</div></div></article>
-<article class="bhajan-card" data-language="Telugu"><div class="bhajan-cover"><img src="assets/bhajans/images/sharanam-ayyappa.webp" alt="Devotional artwork for Sharanam Ayyappa" loading="lazy"><span class="bhajan-type">Saranam song</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Telugu</span><span>Lord Ayyappa</span><span>Bhakti</span></div><h3>Sharanam Ayyappa</h3><p class="bhajan-native" lang="te">శరణం అయ్యప్ప</p><p>A devotional expression of surrender to Lord Ayyappa, evoking the sacred journey to Sabarimala, discipline, humility and the shared spirit of pilgrimage.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/sharanam-ayyappa.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: surrender, pilgrimage, self-discipline and the Ayyappa tradition.</div></div></article>
-<article class="bhajan-card" data-language="Telugu"><div class="bhajan-cover"><img src="assets/bhajans/images/venkateswara-stotram.webp" alt="Devotional artwork for Sri Venkateswara Stotram" loading="lazy"><span class="bhajan-type">Stotram</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Telugu</span><span>Lord Venkateswara</span><span>Prayer</span></div><h3>Sri Venkateswara Stotram</h3><p class="bhajan-native" lang="te">శ్రీ వేంకటేశ్వర స్తోత్రం</p><p>A prayer of praise to Lord Venkateswara of Tirumala, expressing reverence for the divine protector and seeking grace, refuge and blessings.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/venkateswara-stotram.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: praise, refuge, grace and devotion to the Lord of the Seven Hills.</div></div></article>
-<article class="bhajan-card" data-language="Telugu"><div class="bhajan-cover"><img src="assets/bhajans/images/namo-venkatesha.webp" alt="Devotional artwork for Namo Venkatesha Namo Tirumalesha" loading="lazy"><span class="bhajan-type">Devotional song</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Telugu</span><span>Lord Venkateswara</span><span>Namavali</span></div><h3>Namo Venkatesha, Namo Tirumalesha</h3><p class="bhajan-native" lang="te">నమో వేంకటేశా, నమో తిరుమలేశా</p><p>A heartfelt Telugu salutation to Lord Venkateswara, celebrating the sacred presence of Tirumala and the devotee's loving remembrance of the Lord.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/namo-venkatesha.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: remembrance, praise and the sacredness of Tirumala.</div></div></article>
-<article class="bhajan-card" data-language="Hindi"><div class="bhajan-cover"><img src="assets/bhajans/images/om-jai-jagdish-hare.webp" alt="Devotional artwork for Om Jai Jagdish Hare aarti" loading="lazy"><span class="bhajan-type">Aarti</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Hindi</span><span>Lord Vishnu</span><span>Aarti</span></div><h3>Om Jai Jagdish Hare</h3><p class="bhajan-native" lang="hi">ॐ जय जगदीश हरे</p><p>A widely sung Hindu aarti praising Jagdish, the Lord of the universe. Its verses express gratitude, devotion and a prayer for divine guidance and protection.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/om-jai-jagdish-hare.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: gratitude, divine care, protection and the light of worship.</div></div></article>
-<article class="bhajan-card" data-language="Hindi"><div class="bhajan-cover"><img src="assets/bhajans/images/ganesh-aarti.webp" alt="Devotional artwork for Ganesh Aarti" loading="lazy"><span class="bhajan-type">Aarti</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Hindi</span><span>Lord Ganesha</span><span>Aarti</span></div><h3>Ganesh Aarti</h3><p class="bhajan-native" lang="hi">श्री गणेश आरती</p><p>A devotional offering to Lord Ganesha, the remover of obstacles and the auspicious beginning of new undertakings. The aarti celebrates his compassion, wisdom and blessings.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/ganesh-aarti.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: auspicious beginnings, wisdom, wellbeing and the removal of obstacles.</div></div></article>
+<article class="bhajan-card" data-language="Telugu"><div class="bhajan-cover"><img src="assets/bhajans/images/bhaja-govindam.webp" alt="Devotional artwork for Bhaja Govindam" loading="lazy"><span class="bhajan-type">Wisdom hymn</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Telugu</span><span>Lord Krishna</span><span>Vedanta</span></div><h3>Bhaja Govindam</h3><p class="bhajan-native" lang="te">భజ గోవిందం (మోహ ముద్గరం)</p><p>A timeless teaching traditionally associated with Adi Shankaracharya. It calls the listener to seek Govinda, cultivate discernment and remember what truly matters beyond fleeting worldly attachments.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/bhaja-govindam.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: devotion, wisdom, impermanence and the pursuit of spiritual knowledge.</div><div class="bhajan-lyrics"><details><summary>Read complete Telugu lyrics · 34 verses</summary><div class="lyric-body" lang="te">
+<h4>పల్లవి</h4><p class="refrain">భజ గోవిందం భజ గోవిందం
+గోవిందం భజ మూఢమతే ।
+సంప్రాప్తే సన్నిహితే కాలే
+నహి నహి రక్షతి డుకృంకరణే ॥</p>
+<h4>శ్లోకం 2</h4><p>మూఢ జహీహి ధనాగమతృష్ణాం
+కురు సద్బుద్ధిం మనసి వితృష్ణామ్ ।
+యల్లభసే నిజకర్మోపాత్తం
+విత్తం తేన వినోదయ చిత్తమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 3</h4><p>నారీస్తనభర-నాభీదేశం
+దృష్ట్వా మా గా మోహావేశమ్ ।
+ఏతన్మాంసవసాదివికారం
+మనసి విచింతయ వారం వారమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 4</h4><p>నలినీదల-గతజలమతితరలం
+తద్వజ్జీవితమతిశయ-చపలమ్ ।
+విద్ధి వ్యాధ్యభిమానగ్రస్తం
+లోకం శోకహతం చ సమస్తమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 5</h4><p>యావద్విత్తోపార్జనసక్తః
+తావన్నిజపరివారో రక్తః ।
+పశ్చాజ్జీవతి జర్జరదేహే
+వార్తాం కోఽపి న పృచ్ఛతి గేహే ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 6</h4><p>యావత్పవనో నివసతి దేహే
+తావత్పృచ్ఛతి కుశలం గేహే ।
+గతవతి వాయౌ దేహాపాయే
+భార్యా బిభ్యతి తస్మిన్కాయే ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 7</h4><p>బాలస్తావత్క్రీడాసక్తః
+తరుణస్తావత్తరుణీసక్తః ।
+వృద్ధస్తావచ్చింతాసక్తః
+పరమే బ్రహ్మణి కోఽపి న సక్తః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 8</h4><p>కా తే కాంతా కస్తే పుత్రః
+సంసారోఽయమతీవ విచిత్రః ।
+కస్య త్వం కః కుత ఆయాతః
+తత్త్వం చింతయ తదిహ భ్రాతః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 9</h4><p>సత్సంగత్వే నిస్సంగత్వం
+నిస్సంగత్వే నిర్మోహత్వమ్ ।
+నిర్మోహత్వే నిశ్చలతత్త్వం
+నిశ్చలతత్త్వే జీవన్ముక్తిః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 10</h4><p>వయసి గతే కః కామవికారః
+శుష్కే నీరే కః కాసారః ।
+క్షీణే విత్తే కః పరివారః
+జ్ఞాతే తత్త్వే కః సంసారః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 11</h4><p>మా కురు ధన-జన-యౌవన-గర్వం
+హరతి నిమేషాత్కాలః సర్వమ్ ।
+మాయామయమిదమఖిలం హిత్వా
+బ్రహ్మపదం త్వం ప్రవిశ విదిత్వా ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 12</h4><p>దినయామిన్యౌ సాయం ప్రాతః
+శిశిరవసంతౌ పునరాయాతః ।
+కాలః క్రీడతి గచ్ఛత్యాయుః
+తదపి న ముంచత్యాశావాయుః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 13</h4><p>కా తే కాంతా ధనగతచింతా
+వాతుల కిం తవ నాస్తి నియంతా ।
+త్రిజగతి సజ్జనసంగతిరేకా
+భవతి భవార్ణవతరణే నౌకా ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 14</h4><p>ద్వాదశ-మంజరికాభిరశేషః
+కథితో వైయాకరణస్యైషః ।
+ఉపదేశోఽభూద్విద్యా-నిపుణైః
+శ్రీమచ్ఛంకర-భగవచ్ఛరణైః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 15</h4><p>జటిలో ముండీ లుంఛితకేశః
+కాషాయాంబర-బహుకృతవేషః ।
+పశ్యన్నపి చ న పశ్యతి మూఢః
+ఉదరనిమిత్తం బహుకృతవేషః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 16</h4><p>అంగం గలితం పలితం ముండం
+దశనవిహీనం జాతం తుండమ్ ।
+వృద్ధో యాతి గృహీత్వా దండం
+తదపి న ముంచత్యాశాపిండమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 17</h4><p>అగ్రే వహ్నిః పృష్ఠే భానుః
+రాత్రౌ చుబుక-సమర్పిత-జానుః ।
+కరతల-భిక్షస్తరుతలవాసః
+తదపి న ముంచత్యాశాపాశః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 18</h4><p>కురుతే గంగాసాగరగమనం
+వ్రత-పరిపాలనమథవా దానమ్ ।
+జ్ఞానవిహీనః సర్వమతేన
+భజతి న ముక్తిం జన్మశతేన ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 19</h4><p>సురమందిర-తరు-మూల-నివాసః
+శయ్యా భూతలమజినం వాసః ।
+సర్వ-పరిగ్రహ-భోగత్యాగః
+కస్య సుఖం న కరోతి విరాగః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 20</h4><p>యోగరతో వా భోగరతో వా
+సంగరతో వా సంగవిహీనః ।
+యస్య బ్రహ్మణి రమతే చిత్తం
+నందతి నందతి నందత్యేవ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 21</h4><p>భగవద్గీతా కించిదధీతా
+గంగాజల-లవకణికా పీతా ।
+సకృదపి యేన మురారిసమర్చా
+క్రియతే తస్య యమేన న చర్చా ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 22</h4><p>పునరపి జననం పునరపి మరణం
+పునరపి జననీజఠరే శయనమ్ ।
+ఇహ సంసారే బహుదుస్తారే
+కృపయాఽపారే పాహి మురారే ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 23</h4><p>రథ్యాచర్పట-విరచిత-కంథః
+పుణ్యాపుణ్య-వివర్జిత-పంథః ।
+యోగీ యోగనియోజిత-చిత్తః
+రమతే బాలోన్మత్తవదేవ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 24</h4><p>కస్త్వం కోఽహం కుత ఆయాతః
+కా మే జననీ కో మే తాతః ।
+ఇతి పరిభావయ సర్వమసారం
+విశ్వం త్యక్త్వా స్వప్నవిచారమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 25</h4><p>త్వయి మయి చాన్యత్రైకో విష్ణుః
+వ్యర్థం కుప్యసి మయ్యసహిష్ణుః ।
+భవ సమచిత్తః సర్వత్ర త్వం
+వాంఛస్యచిరాద్యది విష్ణుత్వమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 26</h4><p>శత్రౌ మిత్రే పుత్రే బంధౌ
+మా కురు యత్నం విగ్రహసంధౌ ।
+సర్వస్మిన్నపి పశ్యాత్మానం
+సర్వత్రోత్సృజ భేదాజ్ఞానమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 27</h4><p>కామం క్రోధం లోభం మోహం
+త్యక్త్వాఽఽత్మానం పశ్యతి సోఽహమ్ ।
+ఆత్మజ్ఞానవిహీనా మూఢాః
+తే పచ్యంతే నరకనిగూఢాః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 28</h4><p>గేయం గీతా-నామసహస్రం
+ధ్యేయం శ్రీపతి-రూపమజస్రమ్ ।
+నేయం సజ్జన-సంగే చిత్తం
+దేయం దీనజనాయ చ విత్తమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 29</h4><p>సుఖతః క్రియతే కామాభోగః
+పశ్చాదంత శరీరే రోగః ।
+యద్యపి లోకే మరణం శరణం
+తదపి న ముంచతి పాపాచరణమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 30</h4><p>అర్థమనర్థం భావయ నిత్యం
+నాస్తితతః సుఖలేశః సత్యమ్ ।
+పుత్రాదపి ధనభాజాం భీతిః
+సర్వత్రైషా విహితా రీతిః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 31</h4><p>ప్రాణాయామం ప్రత్యాహారం
+నిత్యానిత్య వివేకవిచారమ్ ।
+జాప్యసమేతసమాధివిధానం
+కుర్వవధానం మహదవధానమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 32</h4><p>గురుచరణాంబుజ-నిర్భరభక్తః
+సంసారాదచిరాద్భవ ముక్తః ।
+సేంద్రియమానస-నియమాదేవం
+ద్రక్ష్యసి నిజహృదయస్థం దేవమ్ ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 33</h4><p>మూఢః కశ్చన వైయాకరణో
+డుఃకృంకరణాధ్యయనధురీణః ।
+శ్రీమచ్ఛంకర-భగవచ్ఛిష్యైః
+బోధిత ఆసీచ్ఛోధిత-కరణః ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<h4>శ్లోకం 34</h4><p>భజ గోవిందం భజ గోవిందం
+గోవిందం భజ మూఢమతే ।
+నామస్మరణాదన్యముపాయం
+నహి పశ్యామో భవతరణే ॥</p><p class="refrain">భజ గోవిందం భజ గోవిందం ...</p>
+<p class="lyric-intro">గమనిక: ఇక్కడ ప్రచురించిన పాఠ్యం మీరు అందించిన తెలుగు రూపాన్ని అనుసరిస్తుంది.</p>
+</div></details></div></div></article>
+<article class="bhajan-card" data-language="Telugu"><div class="bhajan-cover"><img src="assets/bhajans/images/sharanam-ayyappa.webp" alt="Devotional artwork for Sharanam Ayyappa" loading="lazy"><span class="bhajan-type">Saranam song</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Telugu</span><span>Lord Ayyappa</span><span>Bhakti</span></div><h3>Sharanam Ayyappa</h3><p class="bhajan-native" lang="te">శరణం అయ్యప్ప</p><p>A devotional expression of surrender to Lord Ayyappa, evoking the sacred journey to Sabarimala, discipline, humility and the shared spirit of pilgrimage.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/sharanam-ayyappa.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: surrender, pilgrimage, self-discipline and the Ayyappa tradition.</div><div class="bhajan-lyrics"><details><summary>Read complete Telugu lyrics</summary><div class="lyric-body" lang="te">
+<p class="refrain">శరణం శరణం అయ్యప్పా
+స్వామి యే శరణం అయ్యప్పా
+శబరిగిరీశ అయ్యప్పా
+స్వామి యే శరణం అయ్యప్పా</p>
+<h4>చరణం 1</h4><p>అది గదిగో శబరిమల – అయ్యప్ప స్వామి ఉన్న మల
+అది గదిగో పళణిమల – అయ్యప్ప సోదరుడు ఉన్న మల
+శరణమయ్యప్ప శరణమయ్యప్ప
+శరణ మయ్యప్ప – స్వామి యే శరణం అయ్యప్పా</p>
+<h4>పల్లవి</h4><p class="refrain">శరణం శరణం అయ్యప్పా
+స్వామి యే శరణం అయ్యప్పా
+శబరిగిరీశ అయ్యప్పా
+స్వామి యే శరణం అయ్యప్పా</p>
+<h4>చరణం 2</h4><p>అదిగదిగో శబరిమల – శివ కేశవులు ఉన్న మల
+ఉన్నవారిని లేనివారిని – తేడలేనిది శబరిమల
+కులమో మతమో జాతి భేదమో
+తేడలేనిది శబరి పీఠం
+శరణమయ్యప్ప శరణమయ్యప్ప
+శరణ మయ్యప్ప – స్వామి యే శరణం అయ్యప్పా</p>
+<h4>చరణం 3</h4><p>అదిగదిగో పళణిమల – శివ పార్వతుల ఉన్న మల
+కైలాసం, వైకుంఠం కలసి – ఉన్నది శబరిమల
+ఈశ్వర హృదయం మాధవ నిలయం
+కలసి ఉన్నది శబరిమల
+శరణమయ్యప్ప శరణమయ్యప్ప
+శరణ మయ్యప్ప – స్వామి యే శరణం అయ్యప్పా</p>
+<h4>చరణం 4</h4><p>అదిగదిగో పంపానది – దక్షిణభారత గంగానది
+ఈశ్వర కేశవ పాదములు – కడిగిన పుణ్యనది
+శబరి పీఠం భక్తజనుల కోసం – ముక్తి దాత వందన పీఠం
+శబరిఎంగిలి ఆరగించిన రాముడు – నడిచిన పుణ్య స్ధలం
+శరణమయ్యప్ప శరణమయ్యప్ప
+శరణ మయ్యప్ప – స్వామి యే శరణం అయ్యప్పా</p>
+<h4>చరణం 5</h4><p>అదిగదిగో కాంతమల – అక్కడ వెలుగును మకరజ్యోతి
+హరిహర పుత్రుడు అయ్యప్ప – హారతి ఇచ్చేదీపమది
+భక్తుల హృదయపు దీపాలా – వెలిగెదా అయ్యప్పా
+అయ్యప్ప స్వామి కిరీటమును – భక్తుల ఆశీర్వాదమును
+శరణమయ్యప్ప శరణమయ్యప్ప
+శరణ మయ్యప్ప – స్వామి యే శరణం అయ్యప్పా</p>
+<p class="refrain">శరణం శరణం అయ్యప్పా
+స్వామి యే శరణం అయ్యప్పా
+శబరిగిరీశ అయ్యప్పా
+స్వామి యే శరణం అయ్యప్పా</p>
+</div></details></div></div></article>
+<article class="bhajan-card" data-language="Telugu"><div class="bhajan-cover"><img src="assets/bhajans/images/venkateswara-stotram.webp" alt="Devotional artwork for Sri Venkateswara Stotram" loading="lazy"><span class="bhajan-type">Stotram</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Telugu</span><span>Lord Venkateswara</span><span>Prayer</span></div><h3>Sri Venkateswara Stotram</h3><p class="bhajan-native" lang="te">శ్రీ వేంకటేశ్వర స్తోత్రం</p><p>A prayer of praise to Lord Venkateswara of Tirumala, expressing reverence for the divine protector and seeking grace, refuge and blessings.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/venkateswara-stotram.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: praise, refuge, grace and devotion to the Lord of the Seven Hills.</div><div class="bhajan-lyrics"><details><summary>Read complete Telugu lyrics</summary><div class="lyric-body" lang="te">
+<h4>శ్లోకం 1</h4><p>కమలాకుచ చూచుక కుంకమతో
+నియతారుణి తాతుల నీలతనో ।
+కమలాయత లోచన లోకపతే
+విజయీభవ వేంకట శైలపతే ॥</p>
+<h4>శ్లోకం 2</h4><p>సచతుర్ముఖ షణ్ముఖ పంచముఖ
+ప్రముఖా ఖిలదైవత మౌళిమణే ।
+శరణాగత వత్సల సారనిధే
+పరిపాలయ మాం వృష శైలపతే ॥</p>
+<h4>శ్లోకం 3</h4><p>అతివేలతయా తవ దుర్విషహై
+రను వేలకృతై రపరాధశతైః ।
+భరితం త్వరితం వృష శైలపతే
+పరయా కృపయా పరిపాహి హరే ॥</p>
+<h4>శ్లోకం 4</h4><p>అధి వేంకట శైల ముదారమతే-
+ర్జనతాభి మతాధిక దానరతాత్ ।
+పరదేవతయా గదితానిగమైః
+కమలాదయితాన్న పరంకలయే ॥</p>
+<h4>శ్లోకం 5</h4><p>కల వేణుర వావశ గోపవధూ
+శత కోటి వృతాత్స్మర కోటి సమాత్ ।
+ప్రతి పల్లవికాభి మతాత్-సుఖదాత్
+వసుదేవ సుతాన్న పరంకలయే ॥</p>
+<h4>శ్లోకం 6</h4><p>అభిరామ గుణాకర దాశరధే
+జగదేక ధనుర్థర ధీరమతే ।
+రఘునాయక రామ రమేశ విభో
+వరదో భవ దేవ దయా జలధే ॥</p>
+<h4>శ్లోకం 7</h4><p>అవనీ తనయా కమనీయ కరం
+రజనీకర చారు ముఖాంబురుహమ్ ।
+రజనీచర రాజత మోమి హిరం
+మహనీయ మహం రఘురామమయే ॥</p>
+<h4>శ్లోకం 8</h4><p>సుముఖం సుహృదం సులభం సుఖదం
+స్వనుజం చ సుకాయమ మోఘశరమ్ ।
+అపహాయ రఘూద్వయ మన్యమహం
+న కథంచన కంచన జాతుభజే ॥</p>
+<h4>శ్లోకం 9</h4><p>వినా వేంకటేశం న నాథో న నాథః
+సదా వేంకటేశం స్మరామి స్మరామి ।
+హరే వేంకటేశ ప్రసీద ప్రసీద
+ప్రియం వేంకటెశ ప్రయచ్ఛ ప్రయచ్ఛ ॥</p>
+<h4>శ్లోకం 10</h4><p>అహం దూరదస్తే పదాం భోజయుగ్మ
+ప్రణామేచ్ఛయా గత్య సేవాం కరోమి ।
+సకృత్సేవయా నిత్య సేవాఫలం త్వం
+ప్రయచ్ఛ పయచ్ఛ ప్రభో వేంకటేశ ॥</p>
+<h4>క్షమాపణ శ్లోకం</h4><p>అజ్ఞానినా మయా దోషా న శేషాన్విహితాన్ హరే ।
+క్షమస్వ త్వం క్షమస్వ త్వం శేషశైల శిఖామణే ॥</p>
+</div></details></div></div></article>
+<article class="bhajan-card" data-language="Telugu"><div class="bhajan-cover"><img src="assets/bhajans/images/namo-venkatesha.webp" alt="Devotional artwork for Namo Venkatesha Namo Tirumalesha" loading="lazy"><span class="bhajan-type">Devotional song</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Telugu</span><span>Lord Venkateswara</span><span>Namavali</span></div><h3>Namo Venkatesha, Namo Tirumalesha</h3><p class="bhajan-native" lang="te">నమో వేంకటేశా, నమో తిరుమలేశా</p><p>A heartfelt Telugu salutation to Lord Venkateswara, celebrating the sacred presence of Tirumala and the devotee's loving remembrance of the Lord.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/namo-venkatesha.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: remembrance, praise and the sacredness of Tirumala.</div><div class="bhajan-lyrics"><details><summary>Read complete Telugu lyrics</summary><div class="lyric-body" lang="te">
+<p class="refrain">నమో వెంకటేశా  నమో తిరుమలేశా
+నమస్తే నమస్తే నమః, ఆఆ ఆ ఆ</p>
+<h4>పల్లవి</h4><p class="refrain">నమో వెంకటేశా, నమో తిరుమలేశా
+నమో వెంకటేశా, నమో తిరుమలేశా
+మహానందమాయే ఓ మహాదేవదేవ
+మహానందమాయే ఓ మహాదేవదేవ
+నమో వెంకటేశా, నమో తిరుమలేశా
+నమో వెంకటేశా, నమో తిరుమలేశా</p>
+<h4>చరణం 1</h4><p>ముడుపులు నీకొసగి మా మొక్కులు తీర్చుమయా
+ముడుపులు నీకొసగి మా మొక్కులు తీర్చుమయా
+ముక్తికోరి వచ్చే నీ భక్తుల బ్రోవుమయా
+భక్తుల బ్రోవుమయా
+నమో వెంకటేశా, నమో తిరుమలేశా
+నమో వెంకటేశా, నమో తిరుమలేశా</p>
+<h4>చరణం 2</h4><p>నరక తుల్యమౌ ఈ భువి స్వర్గము చేయవయా
+నరక తుల్యమౌ ఈ భువి స్వర్గము చేయవయా
+మనుజులు నిను చేరే పరమార్థము తెలుపవయా
+పరమార్థము తెలుపవయా</p>
+<h4>ముగింపు పల్లవి</h4><p class="refrain">నమో వెంకటేశా, నమో తిరుమలేశా
+నమో వెంకటేశా, నమో తిరుమలేశా
+మహానందమాయే ఓ మహాదేవదేవ
+మహానందమాయే ఓ మహాదేవదేవ
+నమో వెంకటేశా, నమో తిరుమలేశా
+నమో వెంకటేశా, నమో తిరుమలేశా
+నమో నమో తిరుమలేశా</p>
+</div></details></div></div></article>
+<article class="bhajan-card" data-language="Hindi"><div class="bhajan-cover"><img src="assets/bhajans/images/om-jai-jagdish-hare.webp" alt="Devotional artwork for Om Jai Jagdish Hare aarti" loading="lazy"><span class="bhajan-type">Aarti</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Hindi</span><span>Lord Vishnu</span><span>Aarti</span></div><h3>Om Jai Jagdish Hare</h3><p class="bhajan-native" lang="hi">ॐ जय जगदीश हरे</p><p>A widely sung Hindu aarti praising Jagdish, the Lord of the universe. Its verses express gratitude, devotion and a prayer for divine guidance and protection.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/om-jai-jagdish-hare.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: gratitude, divine care, protection and the light of worship.</div><div class="bhajan-lyrics"><details><summary>Read complete Hindi lyrics</summary><div class="lyric-body" lang="hi">
+<p class="lyric-intro">पारंपरिक आरती। आपके दिए हुए पाठ के अनुसार।</p>
+<h4>पद 1</h4><p>ॐ जय जगदीश हरे,
+स्वामी जय जगदीश हरे ।
+भक्त जनों के संकट,
+दास जनों के संकट,
+क्षण में दूर करे ।
+ॐ जय जगदीश हरे ॥</p>
+<h4>पद 2</h4><p>जो ध्यावे फल पावे,
+दुःखबिन से मन का,
+स्वामी दुःखबिन से मन का ।
+सुख सम्पति घर आवे,
+सुख सम्पति घर आवे,
+कष्ट मिटे तन का ।
+ॐ जय जगदीश हरे ॥</p>
+<h4>पद 3</h4><p>मात पिता तुम मेरे,
+शरण गहूं किसकी,
+स्वामी शरण गहूं मैं किसकी ।
+तुम बिन और न दूजा,
+तुम बिन और न दूजा,
+आस करूं मैं जिसकी ।
+ॐ जय जगदीश हरे ॥</p>
+<h4>पद 4</h4><p>तुम पूरण परमात्मा,
+तुम अन्तर्यामी,
+स्वामी तुम अन्तर्यामी ।
+पारब्रह्म परमेश्वर,
+पारब्रह्म परमेश्वर,
+तुम सब के स्वामी ।
+ॐ जय जगदीश हरे ॥</p>
+<h4>पद 5</h4><p>तुम करुणा के सागर,
+तुम पालनकर्ता,
+स्वामी तुम पालनकर्ता ।
+मैं मूरख फलकामी
+मैं सेवक तुम स्वामी,
+कृपा करो भर्ता ।
+ॐ जय जगदीश हरे ॥</p>
+<h4>पद 6</h4><p>तुम हो एक अगोचर,
+सबके प्राणपति,
+स्वामी सबके प्राणपति ।
+किस विधि मिलूं दयामय,
+किस विधि मिलूं दयामय,
+तुमको मैं कुमति ।
+ॐ जय जगदीश हरे ॥</p>
+<h4>पद 7</h4><p>दीन-बन्धु दुःख-हर्ता,
+ठाकुर तुम मेरे,
+स्वामी रक्षक तुम मेरे ।
+अपने हाथ उठाओ,
+अपने शरण लगाओ
+द्वार पड़ा तेरे ।
+ॐ जय जगदीश हरे ॥</p>
+<h4>पद 8</h4><p>विषय-विकार मिटाओ,
+पाप हरो देवा,
+स्वमी पाप हरो देवा ।
+श्रद्धा भक्ति बढ़ाओ,
+श्रद्धा भक्ति बढ़ाओ,
+सन्तन की सेवा ।
+ॐ जय जगदीश हरे ॥</p>
+</div></details></div></div></article>
+<article class="bhajan-card" data-language="Hindi"><div class="bhajan-cover"><img src="assets/bhajans/images/ganesh-aarti.webp" alt="Devotional artwork for Ganesh Aarti" loading="lazy"><span class="bhajan-type">Aarti</span></div><div class="bhajan-copy"><div class="bhajan-meta"><span>Hindi</span><span>Lord Ganesha</span><span>Aarti</span></div><h3>Ganesh Aarti</h3><p class="bhajan-native" lang="hi">श्री गणेश आरती</p><p>A devotional offering to Lord Ganesha, the remover of obstacles and the auspicious beginning of new undertakings. The aarti celebrates his compassion, wisdom and blessings.</p><div class="bhajan-audio-label"><span>Listen to the recording</span><span>MP3</span></div><audio controls preload="none"><source src="assets/bhajans/audio/ganesh-aarti.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><div class="bhajan-note">Reflective theme: auspicious beginnings, wisdom, wellbeing and the removal of obstacles.</div><div class="bhajan-lyrics"><details><summary>Read complete Ganesh Aarti lyrics</summary><div class="lyric-body" lang="hi">
+<h4>सुखकर्ता दुखहर्ता</h4><p>सुख करता दुखहर्ता, वार्ता विघ्नाची
+नूर्वी पूर्वी प्रेम कृपा जयाची
+सर्वांगी सुन्दर उटी शेंदु राची
+कंठी झलके माल मुकताफळांची</p>
+<p class="refrain">जय देव जय देव, जय मंगल मूर्ति
+दर्शनमात्रे मनःकामना पूर्ति
+जय देव जय देव</p>
+<h4>रत्नखचित फरा</h4><p>रत्नखचित फरा तुझ गौरीकुमरा
+चंदनाची उटी कुमकुम केशरा
+हीरे जडित मुकुट शोभतो बरा
+रुन्झुनती नूपुरे चरनी घागरिया</p>
+<p class="refrain">जय देव जय देव, जय मंगल मूर्ति
+दर्शनमात्रे मनःकामना पूर्ति
+जय देव जय देव</p>
+<h4>लम्बोदर पीताम्बर</h4><p>लम्बोदर पीताम्बर फनिवर वंदना
+सरल सोंड वक्रतुंडा त्रिनयना
+दास रामाचा वाट पाहे सदना
+संकटी पावावे निर्वाणी रक्षावे सुरवर वंदना</p>
+<p class="refrain">जय देव जय देव, जय मंगल मूर्ति
+दर्शनमात्रे मनःकामना पूर्ति
+जय देव जय देव</p>
+<h4>शेंदुर लाल चढायो</h4><p>शेंदुर लाल चढायो अच्छा गजमुख को
+दोन्दिल लाल बिराजे सूत गौरिहर को
+हाथ लिए गुड लड्डू साई सुरवर को
+महिमा कहे ना जाय लागत हूँ पद को</p>
+<p class="refrain">जय जय जय जय जय
+जय जय जी गणराज विद्यासुखदाता
+धन्य तुम्हारो दर्शन मेरा मत रमता
+जय देव जय देव</p>
+<h4>अष्ट सिद्धि दासी</h4><p>अष्ट सिधि दासी संकट को बैरी
+विघन विनाशन मंगल मूरत अधिकारी
+कोटि सूरज प्रकाश ऐसे छबी तेरी
+गंडस्थल मद्मस्तक झूल शशि बहरी</p>
+<p class="refrain">जय जय जय जय जय
+जय जय जी गणराज विद्यासुखदाता
+धन्य तुम्हारो दर्शन मेरा मत रमता
+जय देव जय देव</p>
+<h4>भावभगत से</h4><p>भावभगत से कोई शरणागत आवे
+संतति संपत्ति सबही भरपूर पावे
+ऐसे तुम महाराज मोको अति भावे
+गोसावीनंदन निशिदिन गुण गावे</p>
+<p class="refrain">जय जय जी गणराज विद्यासुखदाता
+धन्य तुम्हारो दर्शन मेरा मत रमता
+जय देव जय देव</p>
+<p class="lyric-intro">The text above follows the Hindi/Marathi-script version supplied for this page.</p>
+</div></details></div></div></article>
 </div>
-<div class="bhajan-legal"><strong>About recordings and texts:</strong> These audio players use the MP3 files supplied for this website. Traditional compositions, modern arrangements, recordings and published lyric editions can have different copyright statuses. Song lyrics and translations will be added with appropriate attribution and rights checks.</div>
+<div class="bhajan-legal"><strong>About recordings and texts:</strong> These audio players use the MP3 files supplied for this website. Traditional compositions, modern arrangements, recordings and published lyric editions can have different copyright statuses. The lyrics displayed here follow the text supplied for this collection; spelling and wording may vary across editions and singing traditions.</div>
 </div></section>
 <section class="bhajan-bottom"><div class="wrap"><h2>Continue your devotional journey</h2><p>Discover more devotional music, temple heritage, scriptures and stories through BhaktiVani-Shree. New recordings can be added to this library as the collection grows.</p><a href="https://www.youtube.com/@BhaktiVani-shree" target="_blank" rel="noopener noreferrer">Visit BhaktiVani-Shree on YouTube ↗</a></div></section>
 </main>
