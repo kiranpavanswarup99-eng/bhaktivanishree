@@ -76,3 +76,63 @@ footer a:hover{text-decoration:underline}
 footer small{grid-column:1/-1;padding-top:18px;border-top:1px solid #65443a;color:#cbb7a0}
 @media(max-width:800px){.header-inner{justify-content:center}.brand{width:100%;justify-content:center}nav{justify-content:center}.hero{min-height:540px}.feature-layout{grid-template-columns:1fr;max-width:620px}.feature-image img{height:330px}.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-inner{grid-template-columns:1fr}.footer-links{justify-content:flex-start}}
 @media(max-width:520px){nav{gap:4px 11px}nav a{font-size:12px}.hero{min-height:510px}.hero-content{padding:52px 0 42px}.hero-copy{font-size:16px}.section{padding:55px 0}.topic-grid{grid-template-columns:1fr}.topic-card{min-height:0}.feature-image img{height:290px}.footer-links{gap:10px 14px}}
+
+
+/* Shared polish and gentle motion across every page */
+body{
+  background-image:radial-gradient(ellipse at 8% 12%,rgba(216,173,98,.10),transparent 34%),radial-gradient(ellipse at 92% 82%,rgba(100,43,43,.055),transparent 32%);
+}
+header>.wrap:not(.header-inner){
+  display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:12px 0;
+}
+header .brand{transition:transform .25s ease,color .25s ease}
+header .brand:hover{transform:translateY(-2px);color:#9a5b25}
+nav a{position:relative;transition:color .25s ease,border-color .25s ease,transform .25s ease}
+nav a:hover{transform:translateY(-2px)}
+nav a:focus-visible,a:focus-visible{outline:2px solid #bd8a43;outline-offset:4px;border-radius:3px}
+main{animation:page-arrive .7s both}
+.article,.section-intro,.feature-image,.topic-card,.card{
+  animation:soft-rise .75s both;
+}
+.topic-card:nth-child(2),.card:nth-child(2){animation-delay:.08s}
+.topic-card:nth-child(3),.card:nth-child(3){animation-delay:.14s}
+.topic-card:nth-child(4),.card:nth-child(4){animation-delay:.20s}
+.topic-card:nth-child(5),.card:nth-child(5){animation-delay:.26s}
+.topic-card:nth-child(6),.card:nth-child(6){animation-delay:.32s}
+.article h1,.section-intro h1,.section-intro h2{
+  text-wrap:balance;
+}
+.article h1::after,.section-intro h1::after{
+  content:"";display:block;width:66px;height:2px;margin:16px auto 0;
+  background:linear-gradient(90deg,transparent,#c18b42,transparent);
+}
+.article h1{text-align:center}
+.article h2{padding-bottom:7px;border-bottom:1px solid rgba(189,138,67,.22)}
+.verse,.note,blockquote{
+  border-radius:4px;transition:transform .25s ease,box-shadow .25s ease;
+}
+.verse:hover,.note:hover,blockquote:hover{transform:translateY(-2px);box-shadow:0 9px 24px rgba(70,39,25,.08)}
+.card,.topic-card,.feature-image{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(56,31,24,.14);border-color:#c69a60}
+.card img{transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.045)}
+.gallery .card{border-radius:6px}
+.gallery .card img{height:320px}
+footer a{transition:color .2s ease}
+footer a:hover{color:#fff!important}
+.hero-content{animation:hero-arrive 1s both}
+.hero-om{animation:gentle-glow 4s ease-in-out infinite}
+.btn{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.btn:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(18,10,8,.24)}
+@keyframes page-arrive{from{opacity:0}to{opacity:1}}
+@keyframes soft-rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes hero-arrive{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes gentle-glow{0%,100%{text-shadow:0 0 0 rgba(241,207,136,0)}50%{text-shadow:0 0 22px rgba(241,207,136,.5)}}
+@media(max-width:800px){
+  header>.wrap:not(.header-inner){justify-content:center}
+  header>.wrap:not(.header-inner)>.brand{width:100%;justify-content:center}
+  header>.wrap:not(.header-inner)>nav{justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
