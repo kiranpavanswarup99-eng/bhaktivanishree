@@ -1,0 +1,14 @@
+BHATKIVANI-SHREE ADSENSE PRE-LAUNCH CHECKLIST
+[ ] Replace URL placeholders in robots.txt and sitemap.xml.
+[ ] Add public contact email to Contact and Privacy Policy.
+[ ] Confirm rights for all unverified photographs or replace them.
+[ ] Verify scripture wording and numbering against a reliable edition.
+[ ] Add substantial original Hindi/Telugu and English articles.
+[ ] Expand temple histories and festival guides with authoritative references.
+[ ] Replace lyrics placeholders with original/authorised lyrics or hide until ready.
+[ ] Test all navigation and images on mobile and desktop.
+[ ] Ensure no empty, unfinished or thin pages remain.
+[ ] Set up Search Console and submit sitemap.xml.
+[ ] Review current AdSense policies and privacy/consent requirements.
+[ ] Apply only after the public site is complete and crawlable.
+Approval is decided by Google and cannot be guaranteed by this checklist.
