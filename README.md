@@ -1,22 +1,29 @@
 # BhaktiVani-Shree
 
-Traditional temple-inspired static site for GitHub Pages.
+Traditional temple-inspired static website. The production custom domain is configured through Cloudflare Workers: **https://www.bhaktivanishree.com/**. This repository is the source for the site's HTML, CSS, images and crawler files.
 
-## Publish
-1. Upload the contents of this folder to the root of a GitHub repository.
-2. GitHub repository → Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
-3. Replace the placeholder URL in `robots.txt` and `sitemap.xml` with the live GitHub Pages URL.
-4. Test all pages, links and images on mobile and desktop.
+## Source and deployment
+- Keep the website files in the repository root and preserve the `assets/` directory structure.
+- The production Worker must serve the repository's static files, including `index.html`, the HTML pages, `robots.txt`, `sitemap.xml` and `assets/`.
+- After changes are pushed to `main`, deploy the updated static files to the Cloudflare Worker using the deployment workflow configured in the Cloudflare dashboard. Confirm the Worker is serving the latest commit before announcing changes.
+- The custom domain and sitemap use the canonical HTTPS hostname `www.bhaktivanishree.com`.
+- Test the home page, sitemap, robots file, all navigation links and images on mobile and desktop after deployment.
 
-## Before AdSense
-- This is a foundation, not a guarantee of approval.
-- Add a public contact email to Contact and Privacy Policy.
-- Resolve the ten unverified image rights entries in `image-credits.html`; do not publish them until rights are confirmed or replace them.
-- Check scripture wording and verse numbering against a reliable edition.
-- Expand articles with original research and references. Do not submit with thin or unfinished content.
-- Replace Hindi/Telugu lyric placeholders with original or authorised lyrics, or hide that section until ready.
-- Add a privacy/consent solution appropriate to your audience before enabling advertising or analytics.
-- Submit the live sitemap in Search Console and confirm pages are crawlable.
-- Add AdSense code only when instructed through your AdSense account.
+## Current content and rights status
+- The public gallery displays only five photographs whose source and licence are identified in `image-credits.html`.
+- Other supplied photographs remain in the repository but are not displayed until their ownership or reuse permission is confirmed.
+- Hindi and Telugu music sections provide introductory context. No unreviewed lyric placeholders are published.
+- Contact is currently through the BhaktiVani-Shree YouTube channel; no direct email or on-site form is published.
+- The privacy policy describes the current static site and must be updated before adding analytics, advertising, forms or other tracking services.
 
-Google makes the final approval decision. Read its current site-readiness and publisher-policy guidance.
+## Before applying for AdSense
+- Confirm the production Worker has deployed the latest repository version.
+- Verify all scripture quotations, verse numbering and references against reliable editions.
+- Add more substantial original Telugu, Hindi and English articles with useful explanations and trustworthy references.
+- Expand temple histories and festival guides with original research and authoritative sources.
+- Confirm image rights before publishing any additional supplied photographs.
+- Add a public contact email if available.
+- Review current AdSense publisher policies and privacy/consent requirements for the site's audience.
+- Submit `https://www.bhaktivanishree.com/sitemap.xml` in Google Search Console and confirm pages are crawlable.
+
+Google makes the final approval decision. This repository and checklist cannot guarantee AdSense approval.
