@@ -1,14 +1,24 @@
-BHATKIVANI-SHREE ADSENSE PRE-LAUNCH CHECKLIST
-[ ] Replace URL placeholders in robots.txt and sitemap.xml.
-[ ] Add public contact email to Contact and Privacy Policy.
-[ ] Confirm rights for all unverified photographs or replace them.
-[ ] Verify scripture wording and numbering against a reliable edition.
-[ ] Add substantial original Hindi/Telugu and English articles.
-[ ] Expand temple histories and festival guides with authoritative references.
-[ ] Replace lyrics placeholders with original/authorised lyrics or hide until ready.
-[ ] Test all navigation and images on mobile and desktop.
-[ ] Ensure no empty, unfinished or thin pages remain.
-[ ] Set up Search Console and submit sitemap.xml.
-[ ] Review current AdSense policies and privacy/consent requirements.
-[ ] Apply only after the public site is complete and crawlable.
-Approval is decided by Google and cannot be guaranteed by this checklist.
+BHaktiVANI-SHREE ADSENSE PRE-LAUNCH CHECKLIST
+Completed in repository:
+[x] Replace URL placeholders in sitemap.xml with https://www.bhaktivanishree.com URLs.
+[x] Point robots.txt to the production sitemap.
+[x] Remove photographs with unverified reuse rights from public gallery display.
+[x] Remove unfinished Hindi and Telugu lyrics placeholders; add useful language-specific introductory content.
+[x] Improve page descriptions and add affiliate disclosure to site footers.
+[x] Expand introductory scripture, temple, story and festival content.
+[x] Update contact and privacy pages to describe the site's current setup honestly.
+
+Still required before applying:
+[ ] Confirm https://www.bhaktivanishree.com and https://www.bhaktivanishree.com/sitemap.xml load publicly over HTTPS.
+[ ] Confirm Cloudflare Worker serves the latest main-branch files and no older deployment is cached.
+[ ] Add a dedicated public contact email if one is available; otherwise keep the YouTube contact route active.
+[ ] Confirm image ownership/licences for the ten retained but unpublished supplied images before displaying any of them.
+[ ] Independently verify scripture quotations, verse numbering and translations against reliable editions.
+[ ] Add more substantial original Telugu and Hindi articles, not just short introductory sections.
+[ ] Expand temple and festival guides with detailed original research, dates where appropriate, and authoritative citations.
+[ ] Check every page, internal link and image on mobile and desktop.
+[ ] Review Google AdSense policies and applicable privacy/consent requirements before enabling ads.
+[ ] Submit the production sitemap in Google Search Console.
+[ ] Apply only when the public site is complete, useful, crawlable and free of unfinished sections.
+
+AdSense approval is decided by Google and cannot be guaranteed by this checklist.
