@@ -68,6 +68,24 @@
 .divine-tag{display:inline-block;margin-bottom:8px;color:#98713c;font:700 10px Arial,sans-serif;letter-spacing:1.7px}
 @media(max-width:900px){.divine-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.divine-grid{grid-template-columns:1fr}.divine-card img{height:270px}}
+
+/* Ancient Hindu Museum exhibition */
+.museum-exhibition{background:linear-gradient(180deg,#241817 0%,#38211e 100%);color:#f8edda;padding:76px 0}
+.museum-exhibition .eyebrow{color:#d9b66e}
+.museum-exhibition h2{color:#fff1d5}
+.museum-exhibition .museum-intro{max-width:850px;margin:0 auto 34px;text-align:center;color:#eadcc6;line-height:1.8}
+.museum-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.museum-card{overflow:hidden;border:1px solid rgba(222,185,112,.32);border-radius:16px;background:#f7efdf;color:#34231d;box-shadow:0 14px 34px rgba(0,0,0,.2);transition:transform .25s ease,box-shadow .25s ease}
+.museum-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.museum-card img{display:block;width:100%;height:270px;object-fit:contain;background:#e7dfd1;padding:12px}
+.museum-card figcaption{padding:19px 20px 22px}
+.museum-card .museum-tag{display:inline-block;color:#81551d;font-size:.69rem;letter-spacing:.09em;font-weight:800;margin-bottom:8px}
+.museum-card h3{font-family:Georgia,serif;font-size:1.25rem;color:#48251f;margin:0 0 8px}
+.museum-card p{font-size:.93rem;line-height:1.65;margin:0 0 12px;color:#51423a}
+.museum-card a{color:#75421f;font-size:.82rem;font-weight:700}
+.museum-note{max-width:900px;margin:28px auto 0;text-align:center;color:#e7d7bd;font-size:.88rem;line-height:1.7}
+@media(max-width:900px){.museum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.museum-grid{grid-template-columns:1fr}.museum-card img{height:250px}.museum-exhibition{padding:54px 0}}
 </style>
 </head>
 <body>
@@ -113,7 +131,27 @@
 </div>
 <p class="discovery-note">These are photographs of historic artworks, not modern illustrations. Dates and identifications follow the linked museum or Wikimedia Commons records. Please consult each source page for full licence terms.</p>
 </div></section>
-\n<section class="reflection"><div class="wrap"><span class="eyebrow dark">A THOUGHT TO CARRY WITH YOU</span><div class="mantra">सर्वे भवन्तु सुखिनः</div><p>May all beings be happy. May all beings be free from suffering.</p><p>सర్వే సుఖినః సంతు • May peace and well-being reach everyone.</p></div></section>
+\n
+<section class="museum-exhibition" id="ancient-museum">
+<div class="wrap">
+<div class="museum-intro">
+<span class="eyebrow">THE VIRTUAL MUSEUM • संग्रहालय दर्शन</span>
+<h2>Ancient Hindu Museum &amp; Heritage Collection</h2>
+<p>Enter a small digital exhibition of historic Hindu sacred art and objects. Explore bronze deities, temple records and ritual vessels preserved in museum collections. Every label identifies the object, its known date and material, and links to the museum catalogue.</p>
+<p><strong>प्राचीन हिन्दू कला और धरोहर</strong> · प्राचीन मूर्तियाँ, ताम्रपत्र, पूजा-पात्र और परंपरा से जुड़े ऐतिहासिक अवशेष।</p>
+</div>
+<div class="museum-grid">
+<figure class="museum-card"><a href="https://www.metmuseum.org/art/collection/search/39253" target="_blank" rel="noopener noreferrer"><img src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/39253/142568/main-image" alt="Chalukyan period bronze standing Shiva, 10th to 11th century" loading="lazy"></a><figcaption><span class="museum-tag">शिव • BRONZE • 10TH–11TH CENTURY</span><h3>Standing Shiva · खड़े शिव</h3><p>A bronze image from India, dated to the Chalukyan period. The Metropolitan Museum of Art records it as a 10th–11th-century sculpture, showing the refined metalwork traditions of medieval India.</p><a href="https://www.metmuseum.org/art/collection/search/39253" target="_blank" rel="noopener noreferrer">The Met collection record ↗</a></figcaption></figure>
+<figure class="museum-card"><a href="https://www.metmuseum.org/art/collection/search/39223" target="_blank" rel="noopener noreferrer"><img src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/39223/100442/main-image" alt="Standing Vishnu bronze from Kerala, late 10th to 11th century" loading="lazy"></a><figcaption><span class="museum-tag">विष्णु • KERALA BRONZE • 10TH–11TH CENTURY</span><h3>Standing Vishnu · खड़े विष्णु</h3><p>This bronze sculpture is catalogued as a work from Kerala in the late 10th–11th century. The image preserves details of the deity’s ornaments, crown and traditional iconography.</p><a href="https://www.metmuseum.org/art/collection/search/39223" target="_blank" rel="noopener noreferrer">The Met collection record ↗</a></figcaption></figure>
+<figure class="museum-card"><a href="https://www.metmuseum.org/art/collection/search/37397" target="_blank" rel="noopener noreferrer"><img src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/37397/147631/main-image" alt="Chola period Ganesha copper alloy sculpture, Tamil Nadu, 12th century" loading="lazy"></a><figcaption><span class="museum-tag">गणेश • CHOLA • 12TH CENTURY</span><h3>Chola Ganesha · चोलकालीन गणेश</h3><p>A 12th-century copper-alloy sculpture from Tamil Nadu. The museum describes Ganesha’s attributes, including the lasso, axe, sweet and broken tusk.</p><a href="https://www.metmuseum.org/art/collection/search/37397" target="_blank" rel="noopener noreferrer">The Met collection record ↗</a></figcaption></figure>
+<figure class="museum-card"><a href="https://www.metmuseum.org/art/collection/search/75356" target="_blank" rel="noopener noreferrer"><img src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/75356/2066348/main-image" alt="Pair of inscribed Tamil copper plates with temple dedication records and deity engravings" loading="lazy"></a><figcaption><span class="museum-tag">ताम्रपत्र • TAMIL NADU • 19TH CENTURY</span><h3>Copper-Plate Temple Records · मंदिर के ताम्रपत्र</h3><p>These engraved copper plates record gifts dedicated to a temple. Their inscriptions and deity images offer a glimpse into temple endowments, devotional giving and the preservation of important records.</p><a href="https://www.metmuseum.org/art/collection/search/75356" target="_blank" rel="noopener noreferrer">The Met collection record ↗</a></figcaption></figure>
+<figure class="museum-card"><a href="https://www.metmuseum.org/art/collection/search/76738" target="_blank" rel="noopener noreferrer"><img src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/76738/2069886/main-image" alt="10th century copper ritual vessel decorated with lotus petals from ancient Kashmir" loading="lazy"></a><figcaption><span class="museum-tag">पूजा-पात्र • KASHMIR • c. 10TH CENTURY</span><h3>Lotus-Form Ritual Vessel · कमल अलंकृत पात्र</h3><p>This copper vessel from the ancient kingdom of Kashmir is decorated with repeating lotus petals. The museum dates it to around the 10th century and describes its raised ornamental work.</p><a href="https://www.metmuseum.org/art/collection/search/76738" target="_blank" rel="noopener noreferrer">The Met collection record ↗</a></figcaption></figure>
+<figure class="museum-card"><a href="https://www.metmuseum.org/art/collection/search/38944" target="_blank" rel="noopener noreferrer"><img src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/38944/1469174/main-image" alt="Pala period bronze ritual ewer with Manasa, the Hindu snake goddess, 10th century" loading="lazy"></a><figcaption><span class="museum-tag">मनसा देवी • PALA PERIOD • 10TH CENTURY</span><h3>Ritual Ewer with Manasa · मनसा देवी का पात्र</h3><p>A 10th-century bronze object from probably Bihar, decorated with Manasa, the snake goddess. It brings together sacred imagery and the craftsmanship of Pala-period metalwork.</p><a href="https://www.metmuseum.org/art/collection/search/38944" target="_blank" rel="noopener noreferrer">The Met collection record ↗</a></figcaption></figure>
+</div>
+<p class="museum-note">This is a virtual learning exhibition, not a claim that these objects are currently displayed together or that every object was excavated. Dates, materials and regional attributions follow the linked museum catalogue. The Met marks these object images as public domain and makes its Open Access images available for reuse. Always check the individual catalogue record before reuse.</p>
+</div></section>
+
+<section class="reflection"><div class="wrap"><span class="eyebrow dark">A THOUGHT TO CARRY WITH YOU</span><div class="mantra">सर्वे भवन्तु सुखिनः</div><p>May all beings be happy. May all beings be free from suffering.</p><p>सర్వే సుఖినః సంతు • May peace and well-being reach everyone.</p></div></section>
 <section class="section" style="padding-top:48px;padding-bottom:48px"><div class="wrap"><div class="discovery-intro" style="margin-bottom:0"><span class="eyebrow dark">CONTINUE YOUR JOURNEY</span><h2>Let curiosity lead you further</h2><p>Listen to devotional music, read a story, study a verse or plan a visit to a sacred place.</p><div class="hero-actions"><a class="btn btn-gold" href="bhajans.html">Listen to Bhajans ↗</a><a class="btn btn-outline" style="background:#642b2b" href="temples.html">Visit Temple Heritage ↗</a></div></div><p class="discovery-note">BhaktiVani-Shree aims to share devotional learning with care. Historical details and interpretations may differ across regional traditions and sources. Image credits and reuse information are provided with published photographs.</p><p style="text-align:center;margin-top:18px"><a href="image-credits.html">View image credits and permissions register →</a></p></div></section>
 </main>
 <footer><div class="wrap footer-inner"><div><a class="footer-brand" href="index.html">ॐ BhaktiVani-Shree</a><p>Devotional learning, scripture study, temple heritage and bhakti traditions.</p></div><div class="footer-links"><a href="https://www.youtube.com/@BhaktiVani-shree" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.instagram.com/bhakti_vani_shree/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/61579861102091/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="privacy-policy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a><a href="terms.html">Terms</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="image-credits.html">Image credits</a></div><small>© 2026 BhaktiVani-Shree</small></div></footer>
