@@ -280,7 +280,7 @@
   const img=card.querySelector(".temple-wiki-image"),credit=card.querySelector("[data-image-credit]");
   const name=(card.querySelector("h3")?.textContent||"").trim(),query=img?.dataset.wikiTitle||name;
   if(!img||!name)return;
-  const params=new URLSearchParams({action:"query",format:"json",generator:"search",gsrnamespace:"6",gsrsearch:query,gsrlimit:"30",gsrsort:"just_match",prop:"imageinfo",iiprop:"url|extmetadata",iiurlwidth:"1100",origin:"*"});
+  const params=new URLSearchParams({action:"query",format:"json",generator:"search",gsrnamespace:"6",gsrsearch:query,gsrlimit:"30",gsrsort:"just_match",prop:"imageinfo",iiprop:"url|mime|extmetadata",iiurlwidth:"1100",origin:"*"});
   try{
    const response=await fetch("https://commons.wikimedia.org/w/api.php?"+params.toString());
    if(!response.ok)throw new Error("Wikimedia Commons request failed");
