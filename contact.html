@@ -20,12 +20,12 @@
 <div class="contact-social"><b>Prefer social media?</b><p>You can also follow or message BhaktiVani-Shree through our official channels.</p><div><a href="https://www.youtube.com/@BhaktiVani-shree" target="_blank" rel="noopener noreferrer">YouTube ↗</a><a href="https://www.instagram.com/bhakti_vani_shree/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.facebook.com/61579861102091/" target="_blank" rel="noopener noreferrer">Facebook ↗</a></div></div>
 </aside>
 <section class="contact-form-card" id="contact-form"><span class="eyebrow dark">SEND A MESSAGE</span><h2>We’re listening.</h2><p class="contact-form-intro">Fill in the details below. Please use a valid email address so we can reply if a response is needed.</p>
-<form id="bhakti-contact-form" action="/api/contact" method="post">
+<form id="bhakti-contact-form" action="https://formspree.io/f/xkjbpwrl" method="POST">
 <div class="contact-field-row"><label>Your name<input name="name" type="text" autocomplete="name" maxlength="80" placeholder="How should we address you?" required></label><label>Your email<input name="email" type="email" autocomplete="email" maxlength="160" placeholder="you@example.com" required></label></div>
 <label>What is your message about?<select name="topic" required><option value="" selected disabled>Select a topic</option><option>Bhajan or devotional song</option><option>Lyrics, meaning or translation</option><option>Music credits or original composition</option><option>Temple or historical information</option><option>Scripture or spiritual story</option><option>Festival or tradition</option><option>Correction or source suggestion</option><option>Feedback or collaboration</option><option>Other enquiry</option></select></label>
 <label>Subject<input name="subject" type="text" maxlength="120" placeholder="A short subject for your message" required></label>
 <label>Your message<textarea name="message" rows="7" minlength="10" maxlength="4000" placeholder="Write your question, suggestion or feedback here..." required></textarea></label>
-<div class="contact-honeypot" aria-hidden="true"><label>Leave this field empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+<div class="contact-honeypot" aria-hidden="true"><label>Leave this field empty<input name="_gotcha" type="text" tabindex="-1" autocomplete="off"></label></div>
 <label class="contact-consent"><input type="checkbox" name="consent" value="yes" required><span>I understand that the information I submit will be used to respond to my enquiry. Please do not include passwords or sensitive personal information.</span></label>
 <button class="contact-submit" type="submit">Send message <span>↗</span></button>
 <p class="contact-status" id="contact-status" role="status" aria-live="polite">Your email address is not displayed publicly. Messages are intended for the BhaktiVani-Shree team.</p>
@@ -46,10 +46,10 @@
   status.textContent='Sending your message securely. Please wait.';
   status.className='contact-status';
   try{
-   const response=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(form).entries()))});
+   const response=await fetch(form.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)});
    if(!response.ok)throw new Error('The message service is not available yet.');
    const result=await response.json();
-   if(!result||result.success!==true)throw new Error('Your message could not be sent. Please try again later.');
+   if(!result||result.ok!==true)throw new Error('Your message could not be sent. Please try again later.');
    form.reset();status.textContent='Thank you! Your message has been sent successfully. We appreciate you contacting BhaktiVani-Shree.';status.className='contact-status is-success';
   }catch(error){
    status.textContent='The contact message service is being set up. Your message has not been sent yet. Please try again later or contact us through our official social channels.';
