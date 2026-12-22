@@ -266,7 +266,7 @@
  }
  function relevanceScore(title,description,query){
   const haystack=(title+" "+description).toLowerCase().replace(/[_-]/g," ");
-  const terms=query.toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\\s+/).filter(word=>word.length>3&&!stopWords.has(word));
+  const terms=query.toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(word=>word.length>3&&!stopWords.has(word));
   return terms.reduce((score,word)=>score+(haystack.includes(word)?1:0),0);
  }
  async function loadTemplePhoto(card){
@@ -280,15 +280,15 @@
    const data=await response.json(),pages=Object.values(data.query?.pages||{});
    const candidates=pages.map(page=>({page,info:page.imageinfo?.[0],meta:page.imageinfo?.[0]?.extmetadata||{}})).map(item=>{
     const license=(item.meta.LicenseShortName?.value||"").replace(/<[^>]*>/g,"").trim();
-    const description=(item.meta.ImageDescription?.value||"").replace(/<[^>]*>/g," ").replace(/\\s+/g," ");
+    const description=(item.meta.ImageDescription?.value||"").replace(/<[^>]*>/g," ").replace(/\s+/g," ");
     return {...item,license,description,score:relevanceScore(item.page.title||"",description,query)};
    }).filter(item=>{
     const mime=item.info?.mime||"";
-    return item.info&&(item.info.thumburl||item.info.url)&&/^image\\/(jpeg|png|webp|gif|tiff)$/i.test(mime)&&allowed.test(item.license)&&!/(NC|ND)/i.test(item.license)&&item.score>=2;
+    return item.info&&(item.info.thumburl||item.info.url)&&/^image\/(jpeg|png|webp|gif|tiff)$/i.test(mime)&&allowed.test(item.license)&&!/(NC|ND)/i.test(item.license)&&item.score>=2;
    }).sort((a,b)=>b.score-a.score);
    if(!candidates.length)throw new Error("No relevant reusable image found");
    const chosen=candidates[0],info=chosen.info,meta=chosen.meta;
-   const artist=(meta.Artist?.value||"Photographer not stated").replace(/<[^>]*>/g," ").replace(/\\s+/g," ").trim();
+   const artist=(meta.Artist?.value||"Photographer not stated").replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
    const fileTitle=chosen.page.title||"Wikimedia Commons image",fileUrl="https://commons.wikimedia.org/wiki/"+encodeURIComponent(fileTitle.replace(/ /g,"_"));
    img.onload=()=>img.classList.add("image-loaded");
    img.onerror=()=>showFallback(img,credit,query,name);
