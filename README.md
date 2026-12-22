@@ -1,29 +1,27 @@
 # BhaktiVani-Shree
 
-Traditional temple-inspired static website. The production custom domain is configured through Cloudflare Workers: **https://www.bhaktivanishree.com/**. This repository is the source for the site's HTML, CSS, images and crawler files.
+Traditional temple-inspired devotional learning website: https://www.bhaktivanishree.com/
 
 ## Source and deployment
-- Keep the website files in the repository root and preserve the `assets/` directory structure.
-- The production Worker must serve the repository's static files, including `index.html`, the HTML pages, `robots.txt`, `sitemap.xml` and `assets/`.
-- After changes are pushed to `main`, deploy the updated static files to the Cloudflare Worker using the deployment workflow configured in the Cloudflare dashboard. Confirm the Worker is serving the latest commit before announcing changes.
-- The custom domain and sitemap use the canonical HTTPS hostname `www.bhaktivanishree.com`.
-- Test the home page, sitemap, robots file, all navigation links and images on mobile and desktop after deployment.
+- Website source is maintained in this repository as static HTML, CSS, JavaScript and assets.
+- The production custom domain is served through Cloudflare.
+- After committing changes to the deployment branch, confirm that Cloudflare is serving the latest version.
+- Canonical URLs and sitemap entries should use the www HTTPS hostname and the published .html page paths.
+- Test navigation, contact form, media playback, images, sitemap and robots.txt on desktop and mobile after deployment.
 
-## Current content and rights status
-- The public gallery displays only five photographs whose source and licence are identified in `image-credits.html`.
-- Other supplied photographs remain in the repository but are not displayed until their ownership or reuse permission is confirmed.
-- Hindi and Telugu music sections provide introductory context. No unreviewed lyric placeholders are published.
-- Contact is currently through the BhaktiVani-Shree YouTube channel; no direct email or on-site form is published.
-- The privacy policy describes the current static site and must be updated before adding analytics, advertising, forms or other tracking services.
+## Current content and privacy notes
+- The website shares devotional learning and creative content about Hindu temples, scriptures, stories, festivals, bhajans and sacred art.
+- Content is presented in Telugu, Hindi and English where available.
+- The Contact page uses Formspree to process visitor enquiries. The Privacy Policy explains the categories of information requested and the third-party processor.
+- Image permissions and attributions are documented in image-credits.html. Verify each image's current source and licence before adding or republishing it.
+- Do not claim that all photographs are public domain. Creative Commons images may require attribution, share-alike licensing or other conditions.
 
-## Before applying for AdSense
-- Confirm the production Worker has deployed the latest repository version.
-- Verify all scripture quotations, verse numbering and references against reliable editions.
-- Add more substantial original Telugu, Hindi and English articles with useful explanations and trustworthy references.
-- Expand temple histories and festival guides with original research and authoritative sources.
-- Confirm image rights before publishing any additional supplied photographs.
-- Add a public contact email if available.
-- Review current AdSense publisher policies and privacy/consent requirements for the site's audience.
-- Submit `https://www.bhaktivanishree.com/sitemap.xml` in Google Search Console and confirm pages are crawlable.
+## Search visibility checklist
+- Submit https://www.bhaktivanishree.com/sitemap.xml in Google Search Console.
+- Inspect the canonical URL and indexing status of important pages.
+- Use descriptive, unique page titles, meta descriptions, headings, internal links and accurate image alt text.
+- Keep page content useful and natural. Do not add keyword lists or repeat search phrases unnaturally.
+- Review structured data with Google's Rich Results Test when applicable.
+- Check mobile usability, page speed, broken links and image loading.
 
-Google makes the final approval decision. This repository and checklist cannot guarantee AdSense approval.
+Google determines search ranking and AdSense eligibility independently. SEO metadata cannot guarantee rankings, traffic or AdSense approval.
