@@ -420,3 +420,13 @@ footer a:hover{color:#fff!important}
 .skip-link{position:absolute;top:8px;left:8px;z-index:1000;transform:translateY(-160%);padding:11px 16px;background:#fff8ec;color:#321918;border:2px solid #a36c37;border-radius:3px;font:700 14px Arial,sans-serif;box-shadow:0 5px 18px #24171930}
 .skip-link:focus{transform:translateY(0)}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #a36c37;outline-offset:3px}
+
+
+/* Temple collection: editorial context and source-link readability */
+.temple-research-note{max-width:980px;margin:22px auto 26px;padding:18px 21px;background:#fbf3e4;border:1px solid #e6d3b1;border-left:4px solid #ad7a3c;border-radius:4px;color:#604a3b;font-size:14px;line-height:1.8}
+.temple-research-note strong{color:#642b2b}
+.temple-card-copy p a{color:#8b4b25;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;font-weight:600}
+.temple-card-copy p a:hover{color:#5c2927}
+.temple-card-copy p a:focus-visible{outline:3px solid #a36c37;outline-offset:3px}
+.temple-card[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.temple-card,.temple-photo img{transition:none!important;animation:none!important}}
