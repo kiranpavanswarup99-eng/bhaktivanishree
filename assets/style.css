@@ -414,3 +414,9 @@ footer a:hover{color:#fff!important}
 @media(max-width:760px){.language-panel{grid-template-columns:1fr;gap:25px}.about-home-inner{grid-template-columns:1fr;gap:23px}.about-home-symbol{width:125px;height:125px;font-size:57px}}
 @media(max-width:560px){.knowledge-grid{grid-template-columns:1fr}.knowledge-card{padding:22px 19px}.language-list article{align-items:flex-start;flex-direction:column;gap:4px}.language-list b{flex:auto}.faq-list summary{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.knowledge-card{transition:none}}
+
+
+/* Accessibility: keyboard skip link and visible focus indicators */
+.skip-link{position:absolute;top:8px;left:8px;z-index:1000;transform:translateY(-160%);padding:11px 16px;background:#fff8ec;color:#321918;border:2px solid #a36c37;border-radius:3px;font:700 14px Arial,sans-serif;box-shadow:0 5px 18px #24171930}
+.skip-link:focus{transform:translateY(0)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #a36c37;outline-offset:3px}
