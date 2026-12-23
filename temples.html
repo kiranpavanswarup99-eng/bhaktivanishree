@@ -273,9 +273,12 @@
   }
  }
  function relevanceScore(title,description,query){
-  const haystack=(title+" "+description).toLowerCase().replace(/[_-]/g," ");
-  const terms=query.toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(word=>word.length>3&&!stopWords.has(word));
-  return terms.reduce((score,word)=>score+(haystack.includes(word)?1:0),0);
+  const clean=value=>(value||"").toLowerCase().replace(/[_-]/g," ").replace(/[^a-z0-9 ]/g," ");
+  const terms=clean(query).split(/\s+/).filter(word=>word.length>3&&!stopWords.has(word));
+  const titleText=clean(title),descriptionText=clean(description);
+  const titleScore=terms.reduce((score,word)=>score+(titleText.includes(word)?1:0),0);
+  const descriptionScore=terms.reduce((score,word)=>score+(descriptionText.includes(word)?1:0),0);
+  return {titleScore,descriptionScore};
  }
  async function loadTemplePhoto(card){
   const img=card.querySelector(".temple-wiki-image"),credit=card.querySelector("[data-image-credit]");
@@ -289,11 +292,11 @@
    const candidates=pages.map(page=>({page,info:page.imageinfo?.[0],meta:page.imageinfo?.[0]?.extmetadata||{}})).map(item=>{
     const license=(item.meta.LicenseShortName?.value||"").replace(/<[^>]*>/g,"").trim();
     const description=(item.meta.ImageDescription?.value||"").replace(/<[^>]*>/g," ").replace(/\s+/g," ");
-    return {...item,license,description,score:relevanceScore(item.page.title||"",description,query)};
+    return {...item,license,description,...relevanceScore(item.page.title||"",description,query)};
    }).filter(item=>{
     const mime=item.info?.mime||"";
-    return item.info&&(item.info.thumburl||item.info.url)&&/^image\/(jpeg|png|webp|gif|tiff)$/i.test(mime)&&allowed.test(item.license)&&!/(NC|ND)/i.test(item.license)&&item.score>=2;
-   }).sort((a,b)=>b.score-a.score);
+    return item.info&&(item.info.thumburl||item.info.url)&&/^image\/(jpeg|png|webp|gif|tiff)$/i.test(mime)&&allowed.test(item.license)&&!/(NC|ND)/i.test(item.license)&&(item.titleScore>=1||item.descriptionScore>=2);
+   }).sort((a,b)=>b.titleScore-a.titleScore||b.descriptionScore-a.descriptionScore);
    if(!candidates.length)throw new Error("No relevant reusable image found");
    const chosen=candidates[0],info=chosen.info,meta=chosen.meta;
    const artist=(meta.Artist?.value||"Photographer not stated").replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
