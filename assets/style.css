@@ -377,3 +377,40 @@ footer a:hover{color:#fff!important}
 @media(max-width:900px){.reading-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.wisdom-panel,.temple-feature-layout{grid-template-columns:1fr}.temple-feature-art{min-height:260px}.wisdom-verse p{margin:18px 0}}
 @media(max-width:520px){.reading-grid{grid-template-columns:1fr}.reading-card{min-height:0}.wisdom-meaning{padding:23px 19px}}
+
+/* Homepage knowledge, language, about and FAQ sections */
+.knowledge-section{background:#fffdf8}
+.knowledge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;max-width:1060px;margin:auto}
+.knowledge-card{padding:25px 25px 22px;background:linear-gradient(145deg,#fffaf0,#f7eddd);border:1px solid #e4d1ae;box-shadow:0 8px 24px #56341a0a;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.knowledge-card:hover{transform:translateY(-4px);box-shadow:0 15px 30px #56341a15;border-color:#c69a60}
+.knowledge-card>span{color:#a36c37;font:700 10px Arial,sans-serif;letter-spacing:1.7px}
+.knowledge-card h3{margin:10px 0 8px;color:var(--wine);font-size:22px;font-weight:500;line-height:1.3}
+.knowledge-card p{margin:0 0 15px;color:#6e594d;font-size:14px;line-height:1.8}
+.knowledge-card a{color:#8b4a27;font:700 12px Arial,sans-serif;text-decoration:none;border-bottom:1px solid #c69a60;padding-bottom:4px}
+.knowledge-card a:hover{text-decoration:underline}
+.language-section{background:radial-gradient(ellipse at 10% 10%,#754234,#3b211e 70%);color:#f7ead5}
+.language-panel{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,6vw,70px);align-items:center}
+.language-panel h2{margin:12px 0 15px;color:#f4d69f;font-size:clamp(30px,4vw,43px);font-weight:500;line-height:1.2}
+.language-panel p{color:#e6d4bd;font-size:15px;line-height:1.85}
+.language-panel .btn{margin-top:10px}
+.language-list{display:grid;gap:12px}
+.language-list article{display:flex;align-items:center;gap:17px;padding:18px 20px;background:#ffffff0b;border:1px solid #a47a51}
+.language-list b{flex:0 0 78px;color:#f3d39b;font-size:21px;font-weight:500}
+.language-list span{color:#ead8c1;font-size:13px;line-height:1.6}
+.about-home{background:linear-gradient(180deg,#fffaf1,#f4e7d2)}
+.about-home-inner{display:grid;grid-template-columns:.35fr 1.65fr;gap:35px;align-items:center;max-width:960px}
+.about-home-symbol{display:grid;place-items:center;width:170px;height:170px;margin:auto;border:1px solid #c69a60;border-radius:50%;background:radial-gradient(circle,#704033,#3b211e);color:#f1cf88;font-size:75px;box-shadow:0 0 0 12px #d8ad6217,0 12px 30px #56341a18}
+.about-home h2{margin:9px 0 13px;color:var(--wine);font-size:clamp(29px,4vw,40px);font-weight:500}
+.about-home p{color:#6b574b;font-size:15px;line-height:1.85}
+.faq-section{background:#fffdf8}
+.faq-list{max-width:900px;margin:auto;border-top:1px solid #e2cfad}
+.faq-list details{border-bottom:1px solid #e2cfad;padding:0 4px}
+.faq-list summary{position:relative;padding:19px 35px 19px 4px;color:#642b2b;font-size:17px;cursor:pointer;list-style:none}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";position:absolute;right:7px;top:15px;color:#a36c37;font:24px Arial,sans-serif;transition:transform .2s}
+.faq-list details[open] summary:after{content:"−"}
+.faq-list details p{max-width:820px;margin:0;padding:0 30px 20px 4px;color:#705c4e;font-size:14px;line-height:1.85}
+.faq-list a{color:#8b4a27}
+@media(max-width:760px){.language-panel{grid-template-columns:1fr;gap:25px}.about-home-inner{grid-template-columns:1fr;gap:23px}.about-home-symbol{width:125px;height:125px;font-size:57px}}
+@media(max-width:560px){.knowledge-grid{grid-template-columns:1fr}.knowledge-card{padding:22px 19px}.language-list article{align-items:flex-start;flex-direction:column;gap:4px}.language-list b{flex:auto}.faq-list summary{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.knowledge-card{transition:none}}
