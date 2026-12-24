@@ -286,19 +286,25 @@
   const name=(card.querySelector("h3")?.textContent||"").trim(),query=img?.dataset.wikiTitle||name;
   if(!img||!name)return;
   if(img.dataset.photoVerified==="true")return;
-  const params=new URLSearchParams({action:"query",format:"json",generator:"search",gsrnamespace:"6",gsrsearch:query,gsrlimit:"30",gsrsort:"just_match",prop:"imageinfo",iiprop:"url|mime|extmetadata",iiurlwidth:"1100",origin:"*"});
   try{
-   const response=await fetch("https://commons.wikimedia.org/w/api.php?"+params.toString());
-   if(!response.ok)throw new Error("Wikimedia Commons request failed");
-   const data=await response.json(),pages=Object.values(data.query?.pages||{});
-   const candidates=pages.map(page=>({page,info:page.imageinfo?.[0],meta:page.imageinfo?.[0]?.extmetadata||{}})).map(item=>{
-    const license=(item.meta.LicenseShortName?.value||"").replace(/<[^>]*>/g,"").trim();
-    const description=(item.meta.ImageDescription?.value||"").replace(/<[^>]*>/g," ").replace(/\s+/g," ");
-    return {...item,license,description,...relevanceScore(item.page.title||"",description,query)};
-   }).filter(item=>{
-    const mime=item.info?.mime||"";
-    return item.info&&(item.info.thumburl||item.info.url)&&/^image\/(jpeg|png|webp|gif|tiff)$/i.test(mime)&&allowed.test(item.license)&&!/(NC|ND)/i.test(item.license)&&(item.titleScore>=1||item.descriptionScore>=2);
-   }).sort((a,b)=>b.titleScore-a.titleScore||b.descriptionScore-a.descriptionScore);
+   let candidates=[];
+   const searchTerms=[query,query+" Hindu temple architecture"].filter((term,index,array)=>term&&array.indexOf(term)===index);
+   for(const searchTerm of searchTerms){
+    const params=new URLSearchParams({action:"query",format:"json",generator:"search",gsrnamespace:"6",gsrsearch:searchTerm,gsrlimit:"50",gsrsort:"just_match",prop:"imageinfo",iiprop:"url|mime|extmetadata",iiurlwidth:"1100",origin:"*"});
+    const response=await fetch("https://commons.wikimedia.org/w/api.php?"+params.toString());
+    if(!response.ok)continue;
+    const data=await response.json(),pages=Object.values(data.query?.pages||{});
+    const found=pages.map(page=>({page,info:page.imageinfo?.[0],meta:page.imageinfo?.[0]?.extmetadata||{}})).map(item=>{
+     const license=(item.meta.LicenseShortName?.value||"").replace(/<[^>]*>/g,"").trim();
+     const description=(item.meta.ImageDescription?.value||"").replace(/<[^>]*>/g," ").replace(/\s+/g," ");
+     return {...item,license,description,...relevanceScore(item.page.title||"",description,query)};
+    }).filter(item=>{
+     const mime=item.info?.mime||"";
+     return item.info&&(item.info.thumburl||item.info.url)&&/^image\/(jpeg|png|webp|gif|tiff)$/i.test(mime)&&allowed.test(item.license)&&!/(NC|ND)/i.test(item.license)&&(item.titleScore>=1||item.descriptionScore>=2);
+    }).sort((a,b)=>b.titleScore-a.titleScore||b.descriptionScore-a.descriptionScore);
+    candidates.push(...found);
+    if(candidates.length)break;
+   }
    if(!candidates.length)throw new Error("No relevant reusable image found");
    const chosen=candidates[0],info=chosen.info,meta=chosen.meta;
    const artist=(meta.Artist?.value||"Photographer not stated").replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
