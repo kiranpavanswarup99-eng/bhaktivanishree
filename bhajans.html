@@ -95,17 +95,26 @@
 .bhaktivani-listen .bhaktivani-listen-note{font-size:12px;color:#d8c3a5}
 @media(max-width:600px){.bhaktivani-platform-links{flex-direction:column;align-items:stretch;max-width:320px}.bhaktivani-platform-links a{justify-content:center}}
 
-/* Final layout guard: keep the library and cards at the full content width. */
+/* Reliable responsive card layout: two cards per row on desktop. */
 .bhajan-library>.wrap{display:block!important;width:92%!important;max-width:1160px!important;margin-left:auto!important;margin-right:auto!important}
-.bhajan-library .bhajan-intro{width:100%;max-width:790px;margin-left:auto;margin-right:auto}
-.bhajan-library .bhajan-grid{display:grid!important;width:100%!important;max-width:1160px!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:26px!important;row-gap:26px!important;align-items:start!important}
-.bhajan-library .bhajan-grid>.bhajan-card{display:block!important;width:100%!important;min-width:0!important;max-width:none!important;grid-column:auto!important}
+.bhajan-library .bhajan-intro{display:block!important;width:100%!important;max-width:790px!important;margin:0 auto 34px!important}
+.bhajan-library .bhajan-grid{
+  display:flex!important;flex-flow:row wrap!important;align-items:stretch!important;
+  justify-content:flex-start!important;gap:26px!important;
+  width:100%!important;max-width:1160px!important;margin:0 auto!important;
+}
+.bhajan-library .bhajan-grid>.bhajan-card{
+  display:block!important;position:relative!important;float:none!important;
+  flex:0 0 calc((100% - 26px)/2)!important;width:calc((100% - 26px)/2)!important;
+  min-width:0!important;max-width:calc((100% - 26px)/2)!important;
+  grid-column:auto!important;margin:0!important;box-sizing:border-box!important;
+}
 .bhajan-library .bhajan-grid>.bhajan-card[hidden]{display:none!important}
 .bhajan-library .bhajan-youtube{width:100%;max-width:100%}
 @media(max-width:700px){
   .bhajan-library>.wrap{width:calc(100% - 32px)!important}
-  .bhajan-library .bhajan-grid{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}
-  .bhajan-library .bhajan-grid>.bhajan-card{width:100%!important}
+  .bhajan-library .bhajan-grid{display:flex!important;flex-direction:column!important;gap:20px!important}
+  .bhajan-library .bhajan-grid>.bhajan-card{flex:0 0 100%!important;width:100%!important;max-width:100%!important}
 }
 </style>
 <meta property="og:type" content="website">
