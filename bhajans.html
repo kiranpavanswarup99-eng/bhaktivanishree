@@ -26,7 +26,7 @@
 .bhajan-filter{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:0 auto 28px}
 .bhajan-filter button{border:1px solid #d8c39e;border-radius:24px;padding:9px 15px;background:#fffaf1;color:#684235;font:600 12px Arial,sans-serif;cursor:pointer;transition:.2s}
 .bhajan-filter button:hover,.bhajan-filter button.active{background:#642b2b;border-color:#642b2b;color:#fff4df}
-.bhajan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.bhajan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:26px}
 .bhajan-card{overflow:hidden;min-width:0;background:#fffdf8;border:1px solid #e3d1ae;box-shadow:0 12px 32px #56341a12;transition:transform .3s,box-shadow .3s;animation:soft-rise .7s both}
 .bhajan-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #56341a20}
 .bhajan-card[hidden]{display:none}
@@ -50,7 +50,7 @@
 .bhajan-bottom a{color:#f1ce88;font-weight:700;text-decoration:none}
 .bhajan-bottom a:hover{text-decoration:underline}
 .bhajan-legal{max-width:940px;margin:24px auto 0;padding:15px 17px;border:1px solid #ddc79e;background:#f8efdf;color:#735b4c;font-size:12px;line-height:1.7;text-align:left}
-@media(max-width:760px){.bhajan-grid{grid-template-columns:1fr}.bhajan-cover{height:230px}.bhajan-hero{padding:66px 18px}.bhajan-hero:before,.bhajan-hero:after{font-size:90px}}
+@media(max-width:600px){.bhajan-grid{grid-template-columns:1fr;gap:20px}.bhajan-cover{height:230px}.bhajan-hero{padding:66px 18px}.bhajan-hero:before,.bhajan-hero:after{font-size:90px}}
 @media(prefers-reduced-motion:reduce){.bhajan-card,.bhajan-hero-inner{animation:none}.bhajan-cover img{transition:none}}
 
 
