@@ -144,6 +144,37 @@
   grid-template-columns:minmax(0,1fr)!important;gap:20px!important;
  }
 }
+
+/* Final audio-only layout override: six songs in a true two-column grid. */
+.bhajan-library .wrap > .bhajan-audio-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  grid-auto-columns:auto!important;
+  align-items:start!important;
+  justify-content:stretch!important;
+  gap:26px!important;
+  width:100%!important;
+  max-width:1160px!important;
+  margin:0 auto!important;
+}
+.bhajan-library .wrap > .bhajan-audio-grid > article.bhajan-card{
+  display:block!important;
+  float:none!important;
+  position:relative!important;
+  width:auto!important;
+  min-width:0!important;
+  max-width:none!important;
+  grid-column:auto!important;
+  margin:0!important;
+  box-sizing:border-box!important;
+}
+@media(max-width:700px){
+  .bhajan-library .wrap > .bhajan-audio-grid{
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:20px!important;
+  }
+}
 </style>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BhaktiVani-Shree">
