@@ -82,6 +82,27 @@
 .hidden-epics .epic-art img{display:block;width:100%;max-height:320px;object-fit:contain;background:#eee4d5}
 .hidden-epics .epic-art figcaption{padding:9px 12px;font-size:.78rem;line-height:1.5;color:#675746}
 .hidden-epics .epic-art a{color:#75462c;text-decoration:underline;text-underline-offset:2px}
+
+/* Compact Rama cinematic feature: lightweight, accessible and theme-matched */
+.rama-feature{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(260px,.95fr);gap:clamp(18px,3vw,34px);align-items:center;margin:26px 0 30px;padding:clamp(18px,3vw,30px);border:1px solid #e4c99b;border-radius:22px;background:radial-gradient(circle at 78% 42%,#fff2d4 0,#f8ead0 34%,#fffaf1 72%);box-shadow:0 12px 30px #4d2b1710;overflow:hidden}
+.rama-feature-copy .story-tag{background:#f1dfbd}.rama-feature h2{color:#682b35;margin:8px 0 10px;font-size:clamp(1.45rem,3vw,2rem)}
+.rama-feature p{color:#5e4a3c;line-height:1.7;margin:8px 0}.rama-feature .rama-mantra{font-size:1.08rem;font-weight:800;color:#8a4a24;letter-spacing:.04em}
+.rama-stage{position:relative;min-height:250px;display:grid;place-items:center;isolation:isolate;border-radius:17px;background:radial-gradient(ellipse at center,#6e3429 0,#3d1721 58%,#241019 100%);overflow:hidden}
+.rama-stage:before,.rama-stage:after{content:"";position:absolute;inset:12%;border:1px solid #e9c47b55;border-radius:50%;animation:rama-orbit 24s linear infinite}
+.rama-stage:after{inset:21%;border-style:dashed;animation-direction:reverse;animation-duration:32s}
+.rama-halo{position:absolute;width:min(54vw,205px);aspect-ratio:1;border:2px solid #f2cc7b;border-radius:50%;box-shadow:0 0 22px #f5ce7b77,inset 0 0 22px #f5ce7b44;animation:rama-glow 4s ease-in-out infinite}
+.rama-emblem{position:relative;z-index:1;width:min(52%,190px);height:auto;filter:drop-shadow(0 0 14px #e5ad55aa)}
+.rama-stage-label{position:absolute;bottom:15px;left:0;right:0;text-align:center;color:#f8dfaa;font-weight:800;letter-spacing:.18em;font-size:.85rem}
+.rama-petal{position:absolute;width:9px;height:15px;border-radius:90% 10% 90% 10%;background:#e7b45d;opacity:.8;animation:rama-drift 8s linear infinite}
+.rama-petal.p1{left:13%;bottom:-20px;animation-delay:-2s}.rama-petal.p2{left:78%;bottom:-25px;background:#e8a3a1;animation-delay:-5s}.rama-petal.p3{left:48%;bottom:-22px;animation-delay:-7s}
+.rama-feature.is-paused .rama-stage *,.rama-feature.is-paused .rama-stage:before,.rama-feature.is-paused .rama-stage:after{animation-play-state:paused!important}
+.rama-motion-toggle{margin-top:12px;border:1px solid #9c6a37;border-radius:999px;padding:9px 15px;background:#fffaf1;color:#6b2935;font:inherit;font-weight:750;cursor:pointer}
+.rama-motion-toggle:focus-visible{outline:3px solid #b47c4b;outline-offset:3px}
+@keyframes rama-orbit{to{transform:rotate(360deg)}}@keyframes rama-glow{0%,100%{transform:scale(.96);opacity:.72}50%{transform:scale(1.05);opacity:1}}
+@keyframes rama-drift{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}15%{opacity:.9}100%{transform:translate3d(18px,-310px,0) rotate(260deg);opacity:0}}
+@media(max-width:700px){.rama-feature{grid-template-columns:1fr}.rama-stage{min-height:220px}.rama-halo{width:165px}}
+@media(prefers-reduced-motion:reduce){.rama-stage *,.rama-stage:before,.rama-stage:after{animation:none!important}.rama-feature .rama-motion-toggle{display:none}}
+
 </style>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BhaktiVani-Shree">
@@ -113,6 +134,34 @@
 
 <main id="main-content" class="section"><div class="wrap">
 <section class="story-hero"><div class="story-kicker">Bhakti · Itihasa · Purana · Heritage</div><h1>Stories that keep ancient wisdom alive</h1><p>Step into the world of Hindu sacred stories, courageous devotees, quiet sages, divine mysteries and the kings whose vision shaped extraordinary temples. Every story is presented in separate Hindi, Telugu and English sections, with a reflection for everyday life.</p><p>प्राचीन कथाएँ, भक्ति और जीवन की सीख · ప్రాచీన గాథలు, భక్తి మరియు జీవన సందేశం</p><div class="story-art" aria-label="Decorative hand-drawn devotional illustrations"><svg class="doodle" viewBox="0 0 80 80" role="img" aria-label="Hand-drawn lotus"><path d="M40 65C28 55 20 43 25 28c8 5 13 13 15 23 2-17 9-28 18-33 4 17-2 31-18 47Z"/><path d="M40 65C25 60 12 51 10 38c12 1 23 8 30 20M40 65c15-5 28-14 30-27-12 1-23 8-30 20M18 69h44M40 65v7"/><path d="M30 18c3-5 7-8 10-10 3 2 7 5 10 10"/></svg><div class="doodle-caption">Lotus · temple · diya · symbols of devotion, learning and light</div><svg class="doodle" viewBox="0 0 80 80" role="img" aria-label="Hand-drawn temple"><path d="M9 68h62M15 62h50M20 60V38h40v22M16 38h48L40 11 16 38Z"/><path d="M27 38V27l13-16 13 16v11M34 60V47h12v13M22 45h5m26 0h5M40 11V5M36 18h8M12 68l5-4m46 4-5-4"/></svg><svg class="doodle" viewBox="0 0 80 80" role="img" aria-label="Hand-drawn diya lamp"><path d="M14 49c8 14 44 14 52 0-14 4-38 4-52 0Z"/><path d="M40 45c-10-10-4-19 0-27 8 9 10 18 0 27Z"/><path d="M40 42c-4-7-1-12 1-16 4 6 4 11-1 16ZM22 62h36M29 68h22"/><path d="M18 28l-5-5m49 5 5-5M40 13V7"/></svg><svg class="doodle" viewBox="0 0 80 80" role="img" aria-label="Hand-drawn conch shell"><path d="M14 48c0-17 13-30 29-30 14 0 23 11 23 23 0 13-10 22-24 22H20c-4 0-6-6-6-15Z"/><path d="M23 55c6-9 17-17 32-22M29 61c7-10 18-18 34-22M38 62c5-8 12-13 23-16M42 19c-4 8-4 16-1 23M52 23c-5 8-6 16-3 23"/></svg><svg class="doodle" viewBox="0 0 80 80" role="img" aria-label="Hand-drawn Om symbol"><path d="M13 48c0-11 8-18 19-18 8 0 14 5 14 12 0 8-7 14-16 14-6 0-11-4-11-9 0-4 3-7 7-7 3 0 5 2 5 5"/><path d="M43 28c8-5 18-2 19 6 1 7-5 12-13 12M48 22c6-6 18-6 22 1M50 51c5 6 13 7 19 3M59 10h1"/></svg></div></section>
+
+<section class="rama-feature" id="jai-shri-ram" aria-labelledby="rama-feature-title">
+  <div class="rama-feature-copy">
+    <span class="story-tag">Ramayana · Bhakti · Devotional reflection</span>
+    <h2 id="rama-feature-title">Jai Shri Ram: A moment of devotion</h2>
+    <p class="rama-mantra" lang="hi">श्री राम जय राम जय जय राम</p>
+    <p>Pause for a moment of calm and remember the ideals associated with Lord Rama: courage, compassion, truth and responsibility. This small animated devotional feature brings a gentle temple-inspired glow to the Ramayana stories below.</p>
+    <p lang="hi">श्रीराम का स्मरण हमें सत्य, करुणा, धैर्य और कर्तव्य का मार्ग दिखाता है।</p>
+    <p lang="te">శ్రీరామ స్మరణ సత్యం, కరుణ, ధైర్యం మరియు కర్తవ్యాన్ని గుర్తుచేస్తుంది.</p>
+    <button class="rama-motion-toggle" type="button" aria-pressed="false">Pause animation</button>
+  </div>
+  <div class="rama-stage" role="img" aria-label="Decorative animated golden halo, bow and arrow motif with floating flower petals representing devotion to Lord Rama">
+    <span class="rama-halo" aria-hidden="true"></span>
+    <span class="rama-petal p1" aria-hidden="true"></span><span class="rama-petal p2" aria-hidden="true"></span><span class="rama-petal p3" aria-hidden="true"></span>
+    <svg class="rama-emblem" viewBox="0 0 220 240" aria-hidden="true">
+      <defs><linearGradient id="ramaGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b2"/><stop offset=".52" stop-color="#e9b85e"/><stop offset="1" stop-color="#a96b2c"/></linearGradient></defs>
+      <circle cx="110" cy="91" r="53" fill="none" stroke="url(#ramaGold)" stroke-width="2.5" opacity=".9"/>
+      <path d="M110 19l9 22 23-12-7 25 26 2-20 16 20 16-26 2 7 25-23-12-9 22-9-22-23 12 7-25-26-2 20-16-20-16 26-2-7-25 23 12z" fill="none" stroke="url(#ramaGold)" stroke-width="2" opacity=".75"/>
+      <path d="M60 33Q-1 118 60 207M60 33Q119 119 60 207" fill="none" stroke="url(#ramaGold)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M60 33L60 207M49 119H188M179 109l10 10-10 10" fill="none" stroke="#fff0b2" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M96 179q14-13 28 0l-14 18z" fill="url(#ramaGold)"/>
+      <path d="M110 174v-54m-15 18 15-20 15 20" fill="none" stroke="url(#ramaGold)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M85 206q25-16 50 0M92 216q18-10 36 0" fill="none" stroke="#e9b85e" stroke-width="2"/>
+    </svg>
+    <span class="rama-stage-label">॥ जय श्री राम ॥</span>
+  </div>
+</section>
+
 <nav class="story-nav" aria-label="Story sections"><a href="#divine">Divine stories</a><a href="#devotees">Devotees & sages</a><a href="#lesser-known">Lesser-known tales</a><a href="#hidden-epics">Hidden epic chapters</a><a href="#kings">Kings & temples</a><a href="#wisdom">Spiritual wisdom</a></nav>
 <section id="divine" class="story-section"><h2>🌺 Divine stories from the Puranic tradition <svg class="section-doodle" viewBox="0 0 80 80" role="img" aria-label="Hand-drawn lotus"><path d="M40 65C28 55 20 43 25 28c8 5 13 13 15 23 2-17 9-28 18-33 4 17-2 31-18 47Z"/><path d="M40 65C25 60 12 51 10 38c12 1 23 8 30 20M40 65c15-5 28-14 30-27-12 1-23 8-30 20M18 69h44M40 65v7"/><path d="M30 18c3-5 7-8 10-10 3 2 7 5 10 10"/></svg></h2><p class="story-intro">These retellings draw on well-known Hindu scriptural and devotional traditions. Different Puranas, regional tellings and later retellings may preserve different details.</p><div class="story-grid">
 <article class="story-card"><span class="story-tag">Vishnu · Bhagavata Purana</span><h3>Gajendra Moksha: The elephant's prayer</h3><svg class="mini-doodle" viewBox="0 0 80 80" role="img" aria-label="Hand-drawn lotus"><path d="M40 65C28 55 20 43 25 28c8 5 13 13 15 23 2-17 9-28 18-33 4 17-2 31-18 47Z"/><path d="M40 65C25 60 12 51 10 38c12 1 23 8 30 20M40 65c15-5 28-14 30-27-12 1-23 8-30 20M18 69h44M40 65v7"/><path d="M30 18c3-5 7-8 10-10 3 2 7 5 10 10"/></svg><div class="story-lang"><b>हिन्दी</b><p>गजेन्द्र नामक हाथी सरोवर में संकट में पड़ गया। अपनी शक्ति से मुक्त न हो पाने पर उसने भगवान विष्णु को पुकारा। उसकी सच्ची शरणागति पर विष्णु ने उसकी रक्षा की। कथा सिखाती है कि अहंकार छोड़कर किया गया विश्वासपूर्ण समर्पण भी भक्ति का मार्ग है।</p></div><div class="story-lang"><b>తెలుగు</b><p>గజేంద్రుడు సరస్సులో మొసలి పంజాలో చిక్కుకొని తన శక్తితో బయటపడలేక విష్ణువును ప్రార్థించాడు. అతని నిజమైన శరణాగతికి స్పందించి విష్ణువు రక్షించాడని భాగవత కథ చెబుతుంది. బలం కంటే వినయం, భక్తి గొప్పవని ఈ గాథ బోధిస్తుంది.</p></div><div class="story-lang"><b>English</b><p>Gajendra, an elephant king, is caught by a crocodile and cannot free himself. He calls upon Vishnu with complete surrender, and Vishnu comes to his rescue. The episode teaches humility, trust and the strength of sincere devotion.</p></div><div class="story-reflection"><strong>Life lesson:</strong> When personal strength reaches its limit, humility can open the door to courage and help.</div><details class="story-deep-dive"><summary>Read deeper · Context, interpretation &amp; lesson</summary><div class="story-deep-content"><h4>Context and source</h4><div class="story-lang"><b>English</b><p>The Bhagavata Purana (Skandha 8) tells of Gajendra, an elephant king caught by a crocodile and unable to free himself. When his own strength fails, he offers a prayer to the Supreme. The episode is a theological teaching about dependence, grace and the limits of pride, not simply a tale about an animal in danger.</p></div><div class="story-lang" lang="hi"><b>हिन्दी</b><p>भागवत पुराण के अष्टम स्कन्ध में गजेन्द्र की कथा आती है। मगरमच्छ के बन्धन से छूटने में असमर्थ होने पर वह भगवान की शरण में प्रार्थना करता है। यह प्रसंग अहंकार की सीमा, समर्पण और ईश-कृपा का संदेश देता है।</p></div><div class="story-lang" lang="te"><b>తెలుగు</b><p>భాగవత పురాణంలోని అష్టమ స్కంధంలో గజేంద్రుని కథ వస్తుంది. మొసలి పట్టు నుంచి బయటపడలేకపోయినప్పుడు గజేంద్రుడు భగవంతుని శరణు వేడుకుంటాడు. ఈ కథ అహంకారానికి ఉన్న పరిమితి, శరణాగతి, దైవకృపను తెలియజేస్తుంది.</p></div><h4>Reflection and lesson</h4><div class="story-lang"><b>English</b><p>A useful reflection is that asking for help is not failure. The story invites humility, perseverance and trust when personal ability reaches its limit.</p></div><div class="story-lang" lang="hi"><b>हिन्दी</b><p>मदद माँगना हार नहीं है। अपनी शक्ति की सीमा आने पर विनम्रता, धैर्य और विश्वास बनाए रखना इस कथा का संदेश है.</p></div><div class="story-lang" lang="te"><b>తెలుగు</b><p>సహాయం కోరడం ఓటమి కాదు. మన శక్తికి హద్దు వచ్చినప్పుడు వినయం, పట్టుదల, విశ్వాసంతో ముందుకు సాగాలని ఈ కథ సూచిస్తుంది.</p></div><p class="story-source-line"><strong>Suggested source:</strong> Bhagavata Purana, Skandha 8, Gajendra episode. See the source-reading guide below for links and notes on differing traditions.</p></div></details></article>
@@ -221,4 +270,24 @@
 <p class="story-note"><strong>About these retellings:</strong> Sacred narratives are presented as traditional accounts, not as independently verified modern history. Historical temple notes are separated and linked to heritage or government sources. Translations are concise explanatory meanings, not word-for-word translations of original Sanskrit or regional texts. For deeper study, consult the cited texts and scholarly editions.</p>
 </div></main>
 <footer><div class="wrap"><h2 style="color:#f3d7a6">BhaktiVani-Shree</h2><p>Devotional learning, scripture study, temple heritage and bhakti traditions.</p><p><a href="https://www.youtube.com/@BhaktiVani-shree" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.instagram.com/bhakti_vani_shree/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://www.facebook.com/61579861102091/" target="_blank" rel="noopener noreferrer">Facebook</a> · <a href="privacy-policy.html">Privacy</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="terms.html">Terms</a> · <a href="affiliate-disclosure.html">Affiliate disclosure</a> · <a href="image-credits.html">Image credits</a> · <a href="editorial-policy.html">Editorial standards</a></p><small>© 2026 BhaktiVani-Shree</small></div></footer>
+
+<script>
+(() => {
+  const feature = document.querySelector(".rama-feature");
+  const toggle = document.querySelector(".rama-motion-toggle");
+  if (!feature || !toggle) return;
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (reducedMotion.matches) {
+    feature.classList.add("is-paused");
+    toggle.hidden = true;
+    return;
+  }
+  toggle.addEventListener("click", () => {
+    const paused = feature.classList.toggle("is-paused");
+    toggle.setAttribute("aria-pressed", String(paused));
+    toggle.textContent = paused ? "Play animation" : "Pause animation";
+  });
+})();
+</script>
+
 </body></html>
