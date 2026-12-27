@@ -448,3 +448,30 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
   html{scroll-behavior:auto!important}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+
+
+/* Lightweight YouTube playlist facade: no player scripts until clicked */
+.youtube-facade{
+  position:absolute;inset:0;width:100%;height:100%;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:12px;border:0;cursor:pointer;
+  color:#f8ead4;background:
+    radial-gradient(ellipse at 50% 42%,rgba(216,173,98,.20),transparent 48%),
+    linear-gradient(135deg,#56302a,#251614 72%);
+  font:600 13px/1.5 Arial,sans-serif;letter-spacing:.5px;
+}
+.youtube-facade::before,.youtube-facade::after{
+  content:"";position:absolute;inset:12px;border:1px solid rgba(240,205,141,.24);
+  pointer-events:none;
+}
+.youtube-facade::after{inset:19px;border-color:rgba(240,205,141,.12)}
+.youtube-facade-om{color:#f1cf88;font:48px/1 Georgia,serif;text-shadow:0 0 24px rgba(241,207,136,.22)}
+.youtube-play{
+  display:grid;place-items:center;width:58px;height:58px;padding-left:4px;
+  border:1px solid #f1cf88;border-radius:50%;background:#d8ad62;color:#321918;
+  font:22px/1 Arial,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.28);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.youtube-facade:hover .youtube-play{transform:scale(1.08);box-shadow:0 10px 30px rgba(0,0,0,.38)}
+.youtube-facade-label{color:#f5dfb9}
+.youtube-facade:focus-visible{outline:3px solid #fff4df;outline-offset:-6px}
+@media(prefers-reduced-motion:reduce){.youtube-play{transition:none}}
