@@ -12,7 +12,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,250,241,.97);border-
 nav{display:flex;gap:5px 15px;flex-wrap:wrap;align-items:center}
 nav a{text-decoration:none;color:#56372c;font:600 13px/1.4 Arial,sans-serif;padding:8px 2px;border-bottom:2px solid transparent}
 nav a:hover,nav a[aria-current=page]{color:#9a5b25;border-color:var(--gold)}
-.hero{position:relative;isolation:isolate;min-height:590px;display:grid;align-items:center;text-align:center;color:#fff8e9;background:#281511 url("images/Photo_of_God_Krishna_idol.jpg") center 38%/cover no-repeat}
+.hero{position:relative;isolation:isolate;min-height:590px;display:grid;align-items:center;text-align:center;color:#fff8e9;background:radial-gradient(ellipse at 50% 18%,rgba(139,82,45,.42),transparent 48%),linear-gradient(135deg,#241210 0%,#542923 48%,#21110f 100%)}
 .hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(28,13,12,.84),rgba(45,19,16,.62),rgba(28,13,12,.78)),linear-gradient(0deg,rgba(25,12,10,.45),transparent 65%)}
 .hero-content{padding:70px 0 55px}
 .eyebrow{display:inline-block;color:#f1d39a;font:700 11px/1.5 Arial,sans-serif;letter-spacing:3px}
