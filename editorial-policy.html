@@ -3,7 +3,32 @@
 <head>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6233993190126675" crossorigin="anonymous"></script>
 <!-- Google Tag Manager -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PVB3WTHX"></script>
+<script>
+(function () {
+  var loadGTM = function () {
+    if (window.__bhaktiGtmLoaded) return;
+    window.__bhaktiGtmLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PVB3WTHX';
+    document.head.appendChild(script);
+  };
+  var scheduleGTM = function () {
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(loadGTM, { timeout: 2500 });
+    } else {
+      window.setTimeout(loadGTM, 1500);
+    }
+  };
+  if (document.readyState === 'complete') {
+    scheduleGTM();
+  } else {
+    window.addEventListener('load', scheduleGTM, { once: true });
+  }
+})();
+</script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
