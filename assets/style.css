@@ -475,3 +475,42 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .youtube-facade-label{color:#f5dfb9}
 .youtube-facade:focus-visible{outline:3px solid #fff4df;outline-offset:-6px}
 @media(prefers-reduced-motion:reduce){.youtube-play{transition:none}}
+
+
+/* Homepage performance: defer rendering work for below-the-fold sections.
+   Content remains in the document and becomes fully rendered as it approaches the viewport. */
+body.home-page .discover,
+body.home-page .bhakti-video-section,
+body.home-page .daily-wisdom,
+body.home-page .temple-feature,
+body.home-page .latest-reading,
+body.home-page .knowledge-section,
+body.home-page .editorial-promise,
+body.home-page .language-section,
+body.home-page .about-home,
+body.home-page .faq-section,
+body.home-page .closing-verse {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 760px;
+}
+
+/* Avoid the text-shadow repaint loop on the homepage's decorative Om symbol. */
+body.home-page .hero-om {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.home-page .discover,
+  body.home-page .bhakti-video-section,
+  body.home-page .daily-wisdom,
+  body.home-page .temple-feature,
+  body.home-page .latest-reading,
+  body.home-page .knowledge-section,
+  body.home-page .editorial-promise,
+  body.home-page .language-section,
+  body.home-page .about-home,
+  body.home-page .faq-section,
+  body.home-page .closing-verse {
+    content-visibility: visible;
+  }
+}
