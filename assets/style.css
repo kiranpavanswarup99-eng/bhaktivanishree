@@ -514,3 +514,20 @@ body.home-page .hero-om {
     content-visibility: visible;
   }
 }
+
+
+/* Homepage performance: remove entrance animations from the mobile critical path */
+body.home-page main,
+body.home-page main .hero-content,
+body.home-page main .section-intro,
+body.home-page main .feature-image,
+body.home-page main .topic-card,
+body.home-page main .card,
+body.home-page main .reading-card,
+body.home-page main .knowledge-card,
+body.home-page main .editorial-promise-card {
+  animation: none !important;
+}
+body.home-page .hero-om {
+  animation: none !important;
+}
